@@ -63,8 +63,8 @@ const config: ServicePageConfig = {
     title: "La plataforma que te da el control.",
     text: "Con WordPress no dependes de nadie para mantener tu sitio al día: tú decides cuándo y qué actualizar.",
     stats: [
-      { value: "43%", title: "De la web usa WordPress", description: "La plataforma más usada y respaldada del mundo" },
-      { value: "4", title: "Semanas de entrega", description: "El tiempo justo para una estructura completa y bien hecha" },
+      { value: "43%", title: "De la web usa WordPress", description: "La plataforma más usada del mundo (fuente: W3Techs)" },
+      { value: "4", title: "Semanas de entrega", description: "Con capacitación incluida para que lo actualices tú" },
     ],
   },
   process: {
@@ -78,8 +78,8 @@ const config: ServicePageConfig = {
     ],
   },
   cases: {
-    title: "Negocios reales. Sitios que ellos mismos actualizan.",
-    text: "No son maquetas ni plantillas de muestra. Son negocios con presencia profesional en WordPress.",
+    title: "Sitios que sus dueños actualizan solos",
+    text: "Entra y navégalos: están en línea.",
     items: [
       { image: "/images/wordpress/capetillo.png", tag: "Producciones", title: "Capetillo Producciones", description: "Un sitio que tú mismo puedes actualizar, sin depender de nadie para mantenerlo al día", url: "https://capetilloproducciones.mx" },
       { image: "/images/wordpress/cree.png", tag: "Educación", title: "CREE-IXE", description: "Estructura clara y administrable, pensada para que el contenido se mantenga siempre vigente", url: "https://cree-ixe.com" },
@@ -92,13 +92,13 @@ const config: ServicePageConfig = {
     items: [
       { icon: RefreshCw, title: "Fácil de actualizar sin programación", description: "Editor intuitivo para que gestiones tu contenido tú mismo" },
       { icon: ShieldCheck, title: "Seguro y siempre actualizado", description: "Actualizaciones y backups que protegen tu sitio" },
-      { icon: Clock, title: "Entrega en 4 semanas", description: "El tiempo necesario para una estructura completa, sin atajos" },
+      { icon: Clock, title: "Entrega en 4 semanas", description: "Con capacitación para que lo manejes sin depender de nadie" },
       { icon: Award, title: "3 meses de soporte después de la entrega", description: "Ajustes y acompañamiento incluidos sin costo extra" },
     ],
   },
   cta: {
-    title: "¿Listo para gestionar tu propio sitio?",
-    text: "Cuéntanos sobre tu negocio y lo que necesitas mostrar. Desde ahí definimos el alcance correcto para tu proyecto.",
+    title: "¿Quieres actualizar tu sitio tú mismo?",
+    text: "Cuéntanos qué quieres poder cambiar tú solo en tu sitio y te decimos cómo quedaría y cuánto cuesta.",
     priceLabel: "Inversión desde",
     price: "$8,000 MXN",
   },

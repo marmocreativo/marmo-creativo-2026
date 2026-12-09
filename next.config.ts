@@ -16,6 +16,7 @@ const nextConfig: NextConfig = {
         return [
             { source: "/home.html", destination: "/", permanent: true },
             { source: "/outsourcing-creativo", destination: "/outsourcing", permanent: true },
+            { source: "/paginas-web/landing-pages", destination: "/precios", permanent: true },
         ]
     },
 }

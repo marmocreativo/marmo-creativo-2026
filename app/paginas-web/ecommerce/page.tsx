@@ -64,8 +64,8 @@ const config: ServicePageConfig = {
     title: "Tu negocio, abierto todo el día.",
     text: "Con una tienda online no dependes de un horario: tus clientes compran cuando quieren, y tu negocio sigue generando ingresos.",
     stats: [
-      { value: "39%", title: "Usa WooCommerce", description: "La plataforma de e-commerce más usada del mundo" },
-      { value: "5-6", title: "Semanas de entrega", description: "El tiempo necesario para una tienda completa y bien hecha" },
+      { value: "3", title: "Meses de soporte incluidos", description: "Ajustes y acompañamiento después de abrir tu tienda" },
+      { value: "5-6", title: "Semanas de entrega", description: "Diseño, pagos, envíos y pruebas antes de abrir" },
     ],
   },
   process: {
@@ -79,8 +79,8 @@ const config: ServicePageConfig = {
     ],
   },
   cases: {
-    title: "Tiendas reales. Ventas reales.",
-    text: "No son maquetas ni plantillas de muestra. Son negocios que ya venden en línea con una tienda completa y profesional.",
+    title: "Tiendas que ya están vendiendo",
+    text: "Entra, recorre el catálogo y mira cómo se compra.",
     items: [
       { image: "/images/ecommerce/hevia.png", tag: "Arte y galería", title: "Galería Hevia", description: "Una tienda online que muestra cada pieza con la seriedad que merece una galería de arte", url: "https://galeria-hevia.com" },
       { image: "/images/ecommerce/thebroom.png", tag: "E-commerce", title: "The Broom Society", description: "Catálogo completo, pagos integrados y una experiencia de compra clara de inicio a fin", url: "https://thebroomsociety.com" },
@@ -92,13 +92,13 @@ const config: ServicePageConfig = {
     items: [
       { icon: ShoppingCart, title: "Catálogo sin límite de productos", description: "Tu inventario completo, sin restricciones" },
       { icon: CreditCard, title: "Facilidades de pago para tus clientes", description: "Múltiples pasarelas y formas de pago integradas" },
-      { icon: Clock, title: "Entrega en 5-6 semanas", description: "El tiempo justo para una tienda sólida, sin atajos" },
+      { icon: Clock, title: "Entrega en 5-6 semanas", description: "Con pagos y envíos probados antes de abrir" },
       { icon: Award, title: "3 meses de soporte después de la entrega", description: "Ajustes y acompañamiento incluidos sin costo extra" },
     ],
   },
   cta: {
-    title: "¿Listo para vender en línea?",
-    text: "Cuéntanos sobre tu negocio y tu catálogo. Desde ahí definimos el alcance correcto para tu proyecto y te contamos de nuestras facilidades de pago.",
+    title: "¿Vendemos en línea?",
+    text: "Mándanos cuántos productos tienes y cómo envías. Con eso te damos precio, plazo y opciones de pago.",
     priceLabel: "Inversión desde",
     price: "$20,000 MXN",
   },

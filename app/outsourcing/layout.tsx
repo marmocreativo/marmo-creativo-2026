@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Outsourcing Creativo: Diseño y Desarrollo para Agencias | Marmo Creativo",
+  title: "Desarrollo Web en Marca Blanca para Agencias de Diseño | Marmo Creativo",
   description:
-    "Equipo de diseño y desarrollo web a tu disposición: trabajamos en marca blanca para agencias y empresas. Más de 15 años de experiencia.",
+    "Desarrollamos en marca blanca lo que tu agencia diseña: sitios, tiendas, apps y automatizaciones. Tú cobras el proyecto completo. Más de 15 años de experiencia.",
   alternates: { canonical: "/outsourcing" },
 };
 

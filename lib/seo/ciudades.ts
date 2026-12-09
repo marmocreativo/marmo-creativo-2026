@@ -102,7 +102,7 @@ export const ciudades: Ciudad[] = [
       },
       {
         q: "Ya existe alguien que ofrece páginas en 72 horas en Monterrey, ¿en qué se diferencian?",
-        a: "Nuestra propuesta incluye el alta u optimización de tu perfil de Google Maps, el primer año de hosting y dominio, y una garantía clara: si no está lista en 72 horas hábiles, no la pagas.",
+        a: "Nuestra propuesta incluye el alta u optimización de tu perfil de Google Maps, el primer año de hosting y dominio, y entrega en 72 horas hábiles con precio fijo.",
       },
       {
         q: "¿Puedo tener un sitio más grande para mi empresa?",
@@ -120,7 +120,7 @@ export const ciudades: Ciudad[] = [
     intro:
       "Puebla combina turismo, gastronomía, comercio y una industria creciente. Para un negocio local, aparecer en Google cuando alguien busca “cerca de mí” puede ser lo que atrae al cliente que viene de paso o al vecino que busca algo nuevo.",
     contexto:
-      "Atendemos a negocios poblanos en línea. Adaptamos la plantilla de tu giro a tu marca y te ayudamos a configurar tu presencia en Google para que te encuentren por zona.",
+      "Atendemos a negocios poblanos en línea. Adaptamos la estructura probada de tu giro a tu marca y te ayudamos a configurar tu presencia en Google para que te encuentren por zona.",
     zonas: [
       "Centro Histórico de Puebla",
       "Angelópolis y Lomas de Angelópolis",
@@ -134,7 +134,7 @@ export const ciudades: Ciudad[] = [
       },
       {
         q: "Mi negocio es turístico o gastronómico, ¿sirve la Página Express?",
-        a: "Sí. Para restaurantes y cafeterías tenemos una plantilla con menú, ubicación y pedidos o reservaciones por WhatsApp.",
+        a: "Sí. Para restaurantes y cafeterías tenemos una estructura con menú, ubicación y pedidos o reservaciones por WhatsApp.",
       },
       {
         q: "¿Atienden negocios de Cholula y la zona metropolitana?",

@@ -145,9 +145,9 @@ export default function Page() {
 
       <PageHero
         bg="/images/landing_bg.jpg"
-        eyebrow="Creador de sitios web con inteligencia artificial"
-        title="Crea tu página web con IA, lista para aparecer en Google"
-        intro="Cuéntanos de tu negocio, elige entre 3 propuestas de diseño y recibe un sitio rápido, con SEO bien hecho, que tú puedes editar y exportar cuando quieras."
+        eyebrow="Hazlo tú, con nuestra herramienta"
+        title="Arma tu página tú mismo, con ayuda de IA"
+        intro="Es la herramienta que usamos internamente, abierta por invitación. Respondes un briefing, la IA te propone 3 diseños, eliges uno y lo ajustas a tu gusto. Al final te llevas tu sitio en un ZIP."
         bullets={["Sitios en HTML de hasta 7 páginas", "SEO técnico, sitemap e imágenes optimizadas incluidos"]}
       >
         <div className="bg-white text-foreground p-6 sm:p-8 shadow-2xl">
@@ -196,7 +196,7 @@ export default function Page() {
       <Section bg="bg-neutral-100">
         <SectionHeader
           title="Lo que recibes con tu sitio"
-          text="No es una plantilla genérica: el diseño y los textos salen de tu negocio, con una base técnica pensada para Google."
+          text="El diseño y los textos salen de tu briefing, con una base técnica pensada para Google."
         />
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {incluye.map((i) => (

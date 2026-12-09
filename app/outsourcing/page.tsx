@@ -6,8 +6,8 @@ import { Faq } from "@/components/seo/faq";
 import { whatsappLink } from "@/lib/seo/oferta";
 
 const heroStats = [
-  { icon: Briefcase, value: "300+", label: "Proyectos entregados" },
-  { icon: Award, value: "98%", label: "Satisfacción" },
+  { icon: Briefcase, value: "420+", label: "Proyectos entregados" },
+  { icon: Award, value: "140+", label: "Clientes" },
   { icon: Clock, value: "15+", label: "Años de experiencia" },
 ];
 
@@ -20,9 +20,9 @@ const challenges = [
 
 const services = [
   { icon: Code, title: "Desarrollo web", description: "Convertimos tu diseño en sitios corporativos, e-commerce y aplicaciones web", delivery: "2-8 semanas" },
-  { icon: Smartphone, title: "Apps móviles", description: "iOS y Android con tecnología React Native", delivery: "6-12 semanas" },
-  { icon: Monitor, title: "Software desktop", description: "Aplicaciones de escritorio multiplataforma", delivery: "4-10 semanas" },
-  { icon: Zap, title: "Automatizaciones", description: "Bots y scripts para optimizar procesos de tus clientes", delivery: "1-4 semanas" },
+  { icon: Smartphone, title: "Apps móviles", description: "iOS y Android con tecnología React Native", delivery: "15-30 días" },
+  { icon: Monitor, title: "Software desktop", description: "Aplicaciones de escritorio multiplataforma", delivery: "20-40 días" },
+  { icon: Zap, title: "Automatizaciones", description: "Bots y scripts para optimizar procesos de tus clientes", delivery: "5-15 días" },
 ];
 
 const waPartner = whatsappLink("Hola, mi agencia de diseño quiere ser partner");
@@ -77,7 +77,7 @@ export default function Page() {
         bg="/images/outsourcing_bg.jpg"
         eyebrow="Outsourcing técnico para agencias de diseño"
         title="Multiplica tus ingresos sin contratar desarrolladores."
-        intro="Somos el equipo técnico de agencias de diseño exitosas. Desarrollamos lo que tu equipo ya diseñó, bajo tu marca, mientras tú te enfocas en diseñar y conseguir clientes. Gana 20-30% de comisión por proyecto."
+        intro="Desarrollo en marca blanca para agencias de diseño: convertimos tus diseños en sitios, tiendas y apps funcionando, bajo tu nombre. Tú das la cara, cobras el proyecto completo y ganas 20-25% de comisión."
         actions={
           <>
             <a href={waPartner} target="_blank" rel="noopener noreferrer" className={btnLight}>
@@ -166,11 +166,11 @@ export default function Page() {
 
       <CtaBand
         bg="bg-neutral-100"
-        title="¿Listo para ser nuestro partner?"
-        text="Únete a las agencias de diseño que ya confían en nosotros para crecer sin límites técnicos."
+        title="¿Tienes un proyecto que programar?"
+        text="Mándanos el próximo proyecto que estabas por rechazar porque había que programarlo. Te decimos plazo y precio el mismo día."
         cta="Contactar ahora"
         href={waPartner}
-        notes={["Respuesta en 2 horas", "Sin compromiso inicial", "98% satisfacción"]}
+        notes={["Respuesta en 2 horas", "Sin compromiso inicial", "15+ años de experiencia"]}
       />
     </>
   );

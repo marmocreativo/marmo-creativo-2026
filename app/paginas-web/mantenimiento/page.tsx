@@ -4,9 +4,10 @@ import { TestimonialsSlider } from "@/components/home/testimonials-slider";
 import { PageHero } from "@/components/site/service-page";
 import { CtaBand, IconCard, PlansTable, Section, SectionHeader, SplitSection, StatCard, type Plan } from "@/components/site/blocks";
 import { whatsappLink } from "@/lib/seo/oferta";
+import { testimonios } from "@/lib/testimonios";
 
 export const metadata = {
-  title: "Mantenimiento Web para Empresas Grandes | Marmo Creativo",
+  title: "Mantenimiento Web Mensual | Marmo Creativo",
   description:
     "Si tu sitio fue abandonado por negligencia propia o de tu desarrollador anterior, lo rescatamos y lo mantenemos seguro, actualizado y funcionando. Planes desde $800 MXN/mes.",
   keywords: [
@@ -17,7 +18,7 @@ export const metadata = {
     "sitio web abandonado por desarrollador",
   ],
   openGraph: {
-    title: "Mantenimiento Web para Empresas Grandes | Marmo Creativo",
+    title: "Mantenimiento Web Mensual | Marmo Creativo",
     description:
       "Si tu sitio fue abandonado por negligencia propia o de tu desarrollador anterior, lo rescatamos y lo mantenemos funcionando.",
     siteName: "Marmo Creativo",
@@ -28,13 +29,13 @@ export const metadata = {
         url: "/og-web.jpg",
         width: 1200,
         height: 630,
-        alt: "Mantenimiento Web para Empresas Grandes - Marmo Creativo",
+        alt: "Mantenimiento Web Mensual - Marmo Creativo",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mantenimiento Web para Empresas Grandes",
+    title: "Mantenimiento Web Mensual",
     description:
       "Rescatamos sitios abandonados y los mantenemos funcionando. Desde $800 MXN/mes.",
   },
@@ -44,9 +45,8 @@ export const metadata = {
 };
 
 const whyCritical = [
-  { value: "30K", title: "Sitios hackeados diarios", description: "Tu sitio puede ser el siguiente si nadie lo vigila" },
   { value: "24/7", title: "Monitoreo continuo", description: "Vigilancia constante, no revisiones esporádicas" },
-  { value: "90%", title: "Uptime garantizado", description: "Siempre disponible para tus clientes" },
+  { value: "99.9%", title: "Tiempo en línea", description: "Siempre disponible para tus clientes" },
 ];
 
 const services = [
@@ -84,7 +84,7 @@ const plans: Plan[] = [
     name: "Cuidado Total",
     price: "$2,800",
     unit: "MXN + IVA / mes",
-    lead: "Para empresas grandes que no pueden permitirse otro abandono",
+    lead: "Para sitios que no pueden caerse ni un día",
     items: ["Backup diario + versionado", "Updates inmediatos", "Soporte prioritario", "Cambios ilimitados"],
     cta: "Contratar",
     href: whatsappLink("Hola, me interesa el plan Cuidado Total"),
@@ -92,50 +92,34 @@ const plans: Plan[] = [
   },
 ];
 
-const testimonials = [
-  {
-    image: "/images/wordpress/capetillo.png",
-    company: "Capetillo Producciones",
-    name: "Alberto Capetillo",
-    quote: "Rediseñaron nuestro sitio desde cero después de perder el dominio anterior. Hoy tenemos más de 300 artistas posicionados y generamos más de 30 leads al mes.",
-  },
-  {
-    image: "/images/corporativo/geneticlab.png",
-    company: "Genetic Lab",
-    name: "Leopoldo Maciel",
-    quote: "No solo rediseñaron nuestras páginas: desarrollaron herramientas a la medida para nuestros procesos internos. Eso fue lo que realmente cambió la forma en que operamos.",
-  },
-  {
-    image: "/images/custom/review.png",
-    company: "TOEIC MX",
-    name: "Antonio Pérez Martínez",
-    quote: "Rediseñaron y actualizaron nuestro sitio, lo posicionaron correctamente y hoy recibimos más de 3 mil visitas al mes.",
-  },
-];
+const testimonials = testimonios;
 
 export default function Page() {
   return (
     <>
       <PageHero
         bg="/images/mantenimiento_bg.jpg"
-        eyebrow="Para empresas que ya vivieron un sitio abandonado"
+        eyebrow="Para sitios que se quedaron sin quien los cuide"
         title="Tu sitio no debería quedar abandonado otra vez"
-        intro="Ya sea por descuido propio o porque el desarrollador anterior desapareció, un sitio sin mantenimiento es un riesgo real para una empresa grande. Nosotros lo rescatamos y lo mantenemos funcionando."
+        intro="El programador desapareció, nadie actualiza los plugins y nadie sabe dónde está el hosting. Le pasa a muchas empresas. Lo revisamos, lo ponemos al día y lo cuidamos cada mes."
         bullets={["Protección 24/7 contra hackers y caídas", "Backups automáticos y soporte continuo"]}
       >
         <div className="bg-white text-foreground p-6 sm:p-8 shadow-2xl">
-          <p className="text-xs tracking-[0.15em] uppercase text-primary">Riesgo real</p>
-          <h2 className="mt-2 text-2xl font-light">La realidad de los sitios abandonados</h2>
-          <div className="mt-6 grid grid-cols-2 gap-px bg-border border border-border">
-            <div className="bg-white p-4">
-              <div className="text-3xl font-light">30,000</div>
-              <div className="mt-1 text-xs text-muted-foreground">sitios hackeados diariamente</div>
-            </div>
-            <div className="bg-white p-4">
-              <div className="text-3xl font-light">$50K+</div>
-              <div className="mt-1 text-xs text-muted-foreground">costo promedio de un ataque</div>
-            </div>
-          </div>
+          <p className="text-xs tracking-[0.15em] uppercase text-primary">Señales de alerta</p>
+          <h2 className="mt-2 text-2xl font-light">¿Te suena alguna?</h2>
+          <ul className="mt-6 space-y-3 text-sm text-foreground">
+            {[
+              "Nadie sabe dónde está el hosting ni las contraseñas",
+              "Los plugins tienen meses sin actualizarse",
+              "El programador anterior ya no contesta",
+              "Tu sitio carga lento o el navegador dice “No seguro”",
+            ].map((t) => (
+              <li key={t} className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 bg-primary mt-2 shrink-0" />
+                {t}
+              </li>
+            ))}
+          </ul>
           <p className="mt-6 text-sm text-foreground">
             Con mantenimiento profesional, tu sitio deja de ser un riesgo.
           </p>
@@ -145,7 +129,7 @@ export default function Page() {
       <SplitSection
         bg="bg-white"
         title="El abandono sale más caro que el mantenimiento."
-        text="Una empresa grande no puede darse el lujo de que su sitio web quede sin nadie a cargo, sin importar de quién fue la falla."
+        text="Un sitio sin nadie a cargo se vuelve lento, inseguro y un día simplemente deja de funcionar. Cuidarlo cada mes cuesta menos que rescatarlo."
       >
         <div className="grid sm:grid-cols-2 gap-5">
           {whyCritical.map((s) => (
@@ -168,8 +152,8 @@ export default function Page() {
 
       <Section bg="bg-white">
         <SectionHeader
-          title="Empresas que rescatamos. Resultados reales."
-          text="No son maquetas ni casos hipotéticos. Son empresas que volvieron a tener un sitio funcionando como debería."
+          title="Lo que dicen nuestros clientes"
+          text="Con nombre, apellido y sitio en línea. Puedes visitarlos."
         />
         <TestimonialsSlider items={testimonials} />
       </Section>

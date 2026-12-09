@@ -12,21 +12,20 @@ const columnas = [
     links: [
       { label: "Página Express en 72 h", href: "/empezar" },
       { label: "Precios", href: "/precios" },
-      { label: "Landing pages", href: "/paginas-web/landing-pages" },
-      { label: "Sitio corporativo", href: "/paginas-web/sitio-corporativo" },
+      { label: "Sitio Corporativo", href: "/paginas-web/sitio-corporativo" },
       { label: "WordPress", href: "/paginas-web/wordpress" },
-      { label: "E-commerce", href: "/paginas-web/ecommerce" },
-      { label: "CMS a medida", href: "/paginas-web/cms-custom" },
+      { label: "Tienda en línea", href: "/paginas-web/ecommerce" },
+      { label: "Sistemas a medida", href: "/paginas-web/cms-custom" },
       { label: "Mantenimiento", href: "/paginas-web/mantenimiento" },
-      { label: "Creador de sitios con IA", href: "/creador-de-sitios-web" },
     ],
   },
   {
     title: "Servicios",
     links: [
-      { label: "Desarrollo de software", href: "/desarrollo-software" },
       { label: "Diseño gráfico", href: "/diseno-grafico" },
-      { label: "Outsourcing creativo", href: "/outsourcing" },
+      { label: "Desarrollo de software", href: "/desarrollo-software" },
+      { label: "Outsourcing para agencias", href: "/outsourcing" },
+      { label: "Creador con IA", href: "/creador-de-sitios-web" },
       { label: "Para emprendedores", href: "/para-emprendedores" },
       { label: "Portafolio", href: "/portafolio" },
       { label: "Blog", href: "/blog" },
@@ -48,7 +47,7 @@ export function Footer() {
       {/* CTA */}
       <div className="max-w-7xl mx-auto px-6 pt-20 md:pt-28 pb-16 md:pb-24 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
         <h2 className="text-3xl md:text-5xl font-light leading-tight max-w-2xl">
-          Lleva tu negocio a Google en 72 horas.
+          ¿Arrancamos esta semana?
         </h2>
         <div className="flex flex-col sm:flex-row gap-3">
           <Link
@@ -75,7 +74,7 @@ export function Footer() {
         <div>
           <Image src="/images/logo.svg" alt="Marmo Creativo" width={140} height={40} className="h-10 w-auto" />
           <p className="mt-5 text-sm leading-relaxed text-white/60 max-w-xs">
-            Estudio digital mexicano: páginas web, software a medida y diseño gráfico para negocios de todo el país.
+            Estudio digital mexicano. Páginas web, sistemas y diseño para negocios de todo el país, con trato directo y precios fijos.
           </p>
 
           <div className="mt-8 space-y-3 text-sm">

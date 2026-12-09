@@ -13,10 +13,12 @@ const beneficios = [
   "Página profesional lista en 72 horas hábiles",
   "Alta u optimización de tu perfil de Google Maps",
   "Hosting y dominio .com el primer año incluidos",
-  "Si no está lista a tiempo, no la pagas",
+  "Una ronda de ajustes antes de publicar",
 ];
 
-export default function Page() {
+export default async function Page({ searchParams }: { searchParams: Promise<{ paquete?: string }> }) {
+  const { paquete } = await searchParams;
+  const plus = paquete === "plus";
   return (
     <section className="relative -mt-20 min-h-screen flex items-center text-white overflow-hidden">
       <div
@@ -32,10 +34,10 @@ export default function Page() {
             Desde $3,500 MXN · Pago único
           </p>
           <h1 className="text-5xl sm:text-6xl md:text-7xl font-semibold leading-[1.05] tracking-tight">
-            Empieza tu página web.
+            Empieza tu página hoy.
           </h1>
           <p className="mt-6 text-lg sm:text-xl text-white/85 max-w-xl leading-relaxed">
-            Cuéntanos lo básico de tu negocio. Con eso armamos tu página y tu perfil de Google Maps.
+            Llena esto en 2 minutos. Se abre WhatsApp con tus datos y ahí nos mandas tu logo y tus fotos.
           </p>
 
           <ul className="mt-8 space-y-4">
@@ -48,12 +50,13 @@ export default function Page() {
           </ul>
 
           <p className="mt-8 text-sm text-white/60 max-w-md">
-            Las 72 horas hábiles empiezan cuando recibimos tu pago y tu información completa.
+            El plazo (72 horas hábiles en Express, 5 días hábiles en Express Plus) empieza cuando recibimos tu
+            pago y tu información completa.
           </p>
         </div>
 
         {/* Derecha: formulario */}
-        <EmpezarForm />
+        <EmpezarForm plus={plus} />
       </div>
     </section>
   );

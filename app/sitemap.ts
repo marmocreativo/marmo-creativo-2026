@@ -12,7 +12,6 @@ const routes: { path: string; lastModified: string; priority: number }[] = [
   { path: "/precios", lastModified: "2026-10-02", priority: 0.9 },
   { path: "/empezar", lastModified: "2026-10-02", priority: 0.7 },
   { path: "/paginas-web", lastModified: "2026-10-02", priority: 0.8 },
-  { path: "/paginas-web/landing-pages", lastModified: "2026-10-02", priority: 0.8 },
   { path: "/paginas-web/sitio-corporativo", lastModified: "2026-10-02", priority: 0.8 },
   { path: "/paginas-web/wordpress", lastModified: "2026-10-02", priority: 0.8 },
   { path: "/paginas-web/ecommerce", lastModified: "2026-10-02", priority: 0.8 },

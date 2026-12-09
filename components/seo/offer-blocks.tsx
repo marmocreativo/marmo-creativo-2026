@@ -21,7 +21,7 @@ export function OfferHero({ h1, intro }: { h1: string; intro: string }) {
         <h1 className="text-3xl md:text-5xl font-bold leading-tight">{h1}</h1>
         <p className="text-lg md:text-xl text-secondary-foreground/80">{intro}</p>
         <p className="text-accent font-semibold">
-          Desde $3,500 MXN · Garantía: si no está lista en 72 horas hábiles, no la pagas.
+          Desde $3,500 MXN · Lista en 72 horas hábiles.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button

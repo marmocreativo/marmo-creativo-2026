@@ -3,13 +3,13 @@ import { CarruselPortafolio } from "@/components/portafolio/carrusel";
 import { Cog, Code, Globe, Monitor, Rocket, Settings, Smartphone, Target, Workflow, Zap } from "lucide-react";
 import { SiWhatsapp } from "@icons-pack/react-simple-icons";
 import { PageHero } from "@/components/site/service-page";
-import { CtaBand, IconCard, PlansTable, Section, SectionHeader, SplitSection, StatCard, type Plan } from "@/components/site/blocks";
+import { CtaBand, IconCard, PlansTable, Section, SectionHeader, SplitSection, type Plan } from "@/components/site/blocks";
 import { whatsappLink } from "@/lib/seo/oferta";
 
 export const metadata = {
   title: "Desarrollo de Software a Medida | Marmo Creativo",
   description:
-    "Apps móviles, aplicaciones de escritorio, web apps y automatizaciones con JavaScript multiplataforma. Un código, infinitas posibilidades para tu negocio.",
+    "Apps móviles, de escritorio, web y automatizaciones a la medida de tu empresa. Software que quita trabajo repetitivo, con un solo desarrollo para todas las plataformas.",
   keywords: [
     "desarrollo de software México",
     "desarrollo de apps multiplataforma",
@@ -37,7 +37,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Desarrollo de Software a Medida",
     description:
-      "Un código, infinitas posibilidades. Apps móviles, escritorio, web y automatizaciones.",
+      "Software que quita trabajo repetitivo: apps móviles, escritorio, web y automatizaciones.",
   },
   alternates: {
     canonical: "/desarrollo-software",
@@ -50,19 +50,19 @@ const techStack = [
   { logo: "/images/tech/n8n.png", name: "Automatizaciones", description: "Multiplataforma" },
 ];
 
-const stats = [
-  { value: "70%", title: "Ahorro en costos", description: "Un código para múltiples plataformas" },
-  { value: "50%", title: "Tiempo reducido", description: "Desarrollo paralelo en lugar de secuencial" },
-  { value: "90%", title: "Código reutilizable", description: "Máximo aprovechamiento del trabajo" },
+const casos = [
+  { icon: Workflow, title: "Genetic Lab", description: "Herramientas internas para sus procesos de laboratorio, conectadas a su sitio." },
+  { icon: Target, title: "TOEIC MX", description: "Sistema de citas y exámenes de certificación construido desde cero." },
+  { icon: Settings, title: "Fit by Blue", description: "Plataforma para gestionar usuarios y procesos propios del negocio." },
 ];
 
 const advantages = [
-  { icon: Code, title: "JavaScript everywhere", description: "Una sola tecnología para web, móvil y escritorio" },
-  { icon: Zap, title: "Desarrollo acelerado", description: "Reutilización de código reduce tiempo y costos" },
-  { icon: Target, title: "Enfoque empresarial", description: "Software que resuelve problemas reales" },
-  { icon: Workflow, title: "Integraciones poderosas", description: "Conectamos con APIs y bases de datos" },
-  { icon: Settings, title: "Mantenimiento simple", description: "Un solo código base para actualizar" },
-  { icon: Rocket, title: "Escalabilidad total", description: "Arquitectura preparada para crecer" },
+  { icon: Code, title: "Un desarrollo, todas las pantallas", description: "Web, celular y computadora con la misma base de código." },
+  { icon: Zap, title: "Menos tiempo y menos costo", description: "Lo que se hace una vez sirve en todas las plataformas." },
+  { icon: Target, title: "Pensado para tu operación", description: "Partimos de cómo trabaja tu equipo hoy, no de una plantilla de software." },
+  { icon: Workflow, title: "Se conecta con lo que ya usas", description: "Excel, correo, WhatsApp, tu sistema contable o cualquier API." },
+  { icon: Settings, title: "Cambios en un solo lugar", description: "Una mejora se aplica en todas las plataformas a la vez." },
+  { icon: Rocket, title: "Listo para crecer", description: "Si mañana tienes el doble de usuarios, sigue funcionando." },
 ];
 
 const services: (Plan & { icon: typeof Cog })[] = [
@@ -121,10 +121,10 @@ export default function Page() {
     <>
       <PageHero
         bg="/images/software_bg.jpg"
-        eyebrow="Desarrollo multiplataforma"
-        title="Un código para todas las plataformas."
-        intro="Desarrollamos apps móviles, aplicaciones de escritorio, web apps y automatizaciones con JavaScript. Una tecnología, infinitas posibilidades para tu negocio."
-        bullets={["70% menos costo que desarrollo nativo", "50% menos tiempo de desarrollo"]}
+        eyebrow="Desarrollo de software a medida"
+        title="Software que quita trabajo repetitivo de tu empresa"
+        intro="Apps, sistemas internos y automatizaciones para que tu equipo deje de copiar y pegar entre Excel, correo y WhatsApp. Un solo desarrollo que funciona en web, celular y computadora."
+        bullets={["Un solo desarrollo para web, iOS, Android y escritorio", "Te entregamos el código: es tuyo"]}
       >
         <div className="bg-white text-foreground p-6 sm:p-8 shadow-2xl">
           <h2 className="text-2xl font-light">Tecnologías que dominamos</h2>
@@ -151,20 +151,20 @@ export default function Page() {
 
       <SplitSection
         bg="bg-white"
-        title="Los números hablan por sí solos."
-        text="El desarrollo multiplataforma con JavaScript no es una moda: es una forma más eficiente de construir software."
+        title="Software que ya está funcionando"
+        text="Algunos sistemas que hicimos para resolver procesos concretos de nuestros clientes."
       >
         <div className="grid sm:grid-cols-2 gap-5">
-          {stats.map((s) => (
-            <StatCard key={s.title} {...s} />
+          {casos.map((c) => (
+            <IconCard key={c.title} {...c} />
           ))}
         </div>
       </SplitSection>
 
       <Section bg="bg-neutral-100">
         <SectionHeader
-          title="Ventajas del desarrollo JavaScript"
-          text="Una tecnología moderna que cambia la forma de crear software."
+          title="Por qué lo hacemos así"
+          text="Usamos una sola tecnología (JavaScript) para web, celular y escritorio. Para ti significa menos costo y cambios más rápidos."
         />
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {advantages.map((a) => (
@@ -176,7 +176,7 @@ export default function Page() {
       <Section bg="bg-white">
         <SectionHeader
           title="Servicios de desarrollo de software"
-          text="Soluciones tecnológicas a la medida de cada necesidad de tu empresa."
+          text="Precio de arranque y plazo de cada tipo de proyecto. El costo final depende del alcance."
         />
         <PlansTable plans={services} cols={4} />
         <CarruselPortafolio categoria="desarrollo-software" className="mt-16" />
@@ -184,9 +184,9 @@ export default function Page() {
 
       <CtaBand
         bg="bg-neutral-100"
-        title="¿Listo para digitalizar tu empresa?"
-        text="Deja de usar software genérico. Cuéntanos qué necesita tu negocio y desarrollemos la solución correcta."
-        cta="Empezar ahora"
+        title="¿Qué haces a mano que podría hacerse solo?"
+        text="Cuéntanos el proceso y te decimos si se puede automatizar y cuánto costaría."
+        cta="Platícanos tu proceso"
         href={whatsappLink("Hola, quisiera empezar mi proyecto de software")}
       />
     </>

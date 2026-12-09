@@ -4,7 +4,7 @@ import { Check, ChevronRight, Clock, X } from "lucide-react";
 import { SiWhatsapp } from "@icons-pack/react-simple-icons";
 import { Faq } from "@/components/seo/faq";
 import { JsonLd } from "@/components/seo/json-ld";
-import { faqsPrecios, whatsappLink } from "@/lib/seo/oferta";
+import { faqsPrecios, paquetesWeb, whatsappLink } from "@/lib/seo/oferta";
 
 export const metadata: Metadata = {
   title: "Precios de Páginas Web en México 2026 | Desde $3,500 MXN",
@@ -18,64 +18,7 @@ export const metadata: Metadata = {
   },
 };
 
-const paquetes = [
-  {
-    name: "Express",
-    badge: "Más popular",
-    price: "$3,500",
-    note: "Pago único · incluye hosting y dominio .com el primer año",
-    lead: "Qué incluye:",
-    items: [
-      "1 página con plantilla de tu giro",
-      "Entrega en 72 horas hábiles",
-      "Alta u optimización de Google Maps",
-      "Botón de WhatsApp y formulario",
-      "Hosting + dominio .com el primer año",
-      "Certificado SSL",
-      "1 ronda de cambios",
-    ],
-    cta: "Empezar con Express",
-    href: "/empezar",
-  },
-  {
-    name: "Express Plus",
-    price: "$5,000",
-    note: "Pago único · incluye hosting y dominio .com el primer año",
-    lead: "Todo lo de Express, más:",
-    items: ["Hasta 5 secciones", "Galería de fotos", "Blog básico", "SEO local básico", "Entrega en 5 días"],
-    cta: "Quiero Express Plus",
-    href: "/empezar",
-  },
-  {
-    name: "Sitio Corporativo",
-    price: "$7,000",
-    note: "Pago único · hosting y dominio se cotizan aparte",
-    lead: "Diseño a la medida:",
-    items: [
-      "Varias secciones con diseño propio",
-      "Estructura sólida para tu empresa",
-      "Optimización de velocidad",
-      "Entrega en 3-4 semanas",
-    ],
-    cta: "Ver Sitio Corporativo",
-    href: "/paginas-web/sitio-corporativo",
-  },
-  {
-    name: "Proyectos a medida",
-    price: "$8,000+",
-    note: "Se cotiza según el alcance",
-    lead: "Para necesidades específicas:",
-    items: [
-      "WordPress",
-      "Tienda en línea (e-commerce)",
-      "CMS y sistemas a medida",
-      "Mantenimiento web",
-      "Entrega en 4-6 semanas",
-    ],
-    cta: "Ver todos los servicios",
-    href: "/paginas-web",
-  },
-];
+const paquetes = paquetesWeb;
 
 const renovaciones = [
   { price: "$1,500", detail: "Hosting + dominio .com", note: "Por año, a partir del segundo año." },
@@ -106,7 +49,7 @@ const comparativaGrupos: {
   {
     title: "Lo que incluye",
     rows: [
-      { feature: "Hecha por un profesional", wix: false, express: true, agencia: true },
+      { feature: "Diseñada por una persona, no por ti", wix: false, express: true, agencia: true },
       { feature: "Alta en Google Maps", wix: false, express: true, agencia: "Rara vez" },
       { feature: "Hosting y dominio el primer año", wix: false, express: true, agencia: false },
       { feature: "Botón de WhatsApp y formulario", wix: true, express: true, agencia: true },
@@ -118,7 +61,7 @@ const comparativaGrupos: {
     title: "Servicio",
     rows: [
       { feature: "Trato directo con quien la hace", wix: false, express: true, agencia: "Depende" },
-      { feature: "Garantía de tiempo de entrega", wix: false, express: true, agencia: false },
+      { feature: "Fecha de entrega definida desde el inicio", wix: false, express: true, agencia: false },
       { feature: "El dominio es tuyo", wix: true, express: true, agencia: "Depende" },
     ],
   },
@@ -171,11 +114,11 @@ export default function Page() {
             Precio fijo · Sin mensualidades ocultas
           </p>
           <h1 className="text-5xl sm:text-6xl md:text-7xl font-semibold leading-[1.05] tracking-tight max-w-4xl">
-            Precios claros para tu página web.
+            Sabes cuánto pagas antes de empezar.
           </h1>
           <p className="mt-6 sm:mt-8 text-lg sm:text-xl text-white/85 max-w-2xl leading-relaxed">
             Desde <strong className="text-white">$3,500 MXN</strong>, con hosting y dominio .com el primer año
-            incluidos. Elige el paquete que corresponde a la etapa de tu negocio.
+            incluidos. Elige según qué tan rápido y qué tan a la medida lo necesitas.
           </p>
           <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
             <Link
@@ -210,6 +153,7 @@ export default function Page() {
             <p className="text-lg text-muted-foreground leading-relaxed">
               Pagas una vez y el primer año de hosting y dominio .com viene incluido en Express y Express
               Plus. Si tu proyecto crece, ampliamos tu página y te descontamos lo que ya pagaste por la base.
+              Precios en pesos mexicanos; si requieres factura, se agrega el IVA.
             </p>
           </div>
 
@@ -228,7 +172,7 @@ export default function Page() {
                 <div className="flex flex-col flex-1 px-6 py-6">
                   <div className="text-5xl font-light text-foreground">
                     {p.price}
-                    <span className="ml-2 text-base text-muted-foreground">MXN</span>
+                    <span className="ml-2 text-base text-muted-foreground">{p.unit ?? "MXN"}</span>
                   </div>
                   <p className="mt-2 text-xs text-muted-foreground min-h-[32px]">{p.note}</p>
 

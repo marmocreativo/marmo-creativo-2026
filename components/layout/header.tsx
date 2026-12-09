@@ -15,23 +15,26 @@ import {
 import { NavDropdown } from "./nav-dropdown";
 import { UserAccess } from "./user-access";
 
-const paginasWebItems = [
-  { label: "Precios", href: "/precios" },
+const rapidoItems = [
   { label: "Página Express en 72 h", href: "/empezar" },
-  { label: "Todos los paquetes", href: "/paginas-web" },
-  { label: "Landing Pages", href: "/paginas-web/landing-pages" },
+  { label: "Express Plus", href: "/empezar?paquete=plus" },
+  { label: "Precios", href: "/precios" },
+  { label: "Todas las páginas web", href: "/paginas-web" },
+];
+
+const aLaMedidaItems = [
   { label: "Sitio Corporativo", href: "/paginas-web/sitio-corporativo" },
   { label: "WordPress", href: "/paginas-web/wordpress" },
-  { label: "E-commerce", href: "/paginas-web/ecommerce" },
-  { label: "CMS Custom", href: "/paginas-web/cms-custom" },
+  { label: "Tienda en línea", href: "/paginas-web/ecommerce" },
+  { label: "Sistemas a medida", href: "/paginas-web/cms-custom" },
   { label: "Mantenimiento", href: "/paginas-web/mantenimiento" },
-  { label: "Creador de sitios con IA", href: "/creador-de-sitios-web" },
 ];
 
 const otrosServiciosItems = [
-  { label: "Desarrollo de Software", href: "/desarrollo-software" },
-  { label: "Diseño Gráfico", href: "/diseno-grafico" },
-  { label: "Outsourcing", href: "/outsourcing" },
+  { label: "Diseño gráfico", href: "/diseno-grafico" },
+  { label: "Desarrollo de software", href: "/desarrollo-software" },
+  { label: "Outsourcing para agencias", href: "/outsourcing" },
+  { label: "Creador con IA (hazlo tú)", href: "/creador-de-sitios-web" },
 ];
 
 const herramientasItems = [
@@ -41,7 +44,8 @@ const herramientasItems = [
 ];
 
 const grupos = [
-  { label: "Páginas Web", items: paginasWebItems },
+  { label: "Página en 72 h", items: rapidoItems },
+  { label: "A la medida", items: aLaMedidaItems },
   { label: "Otros servicios", items: otrosServiciosItems },
 ];
 
@@ -71,7 +75,7 @@ export function Header() {
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between h-20 px-6 gap-6">
         {/* Izquierda: logo + navegación */}
-        <div className="flex items-center gap-10">
+        <div className="flex items-center gap-6 xl:gap-10">
           <Link href="/" className="flex items-center">
             <Image
               src="/images/logo.svg"
@@ -83,7 +87,7 @@ export function Header() {
             />
           </Link>
 
-          <nav className="hidden lg:flex items-center gap-7">
+          <nav className="hidden xl:flex items-center gap-7">
             {grupos.map((g) => (
               <NavDropdown key={g.label} label={g.label} items={g.items} />
             ))}
@@ -91,7 +95,7 @@ export function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-white/90 hover:text-white transition-colors"
+                className="whitespace-nowrap text-sm font-medium text-white/90 hover:text-white transition-colors"
               >
                 {link.label}
               </Link>
@@ -102,19 +106,19 @@ export function Header() {
 
         {/* Derecha: WhatsApp + CTA (desktop) y hamburguesa (móvil) */}
         <div className="flex items-center justify-end gap-2">
-          <div className="hidden lg:flex items-center gap-6">
+          <div className="hidden xl:flex items-center gap-6">
             <a
               href="https://wa.me/525523995604"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm font-medium text-white/90 hover:text-white transition-colors"
+              className="whitespace-nowrap text-sm font-medium text-white/90 hover:text-white transition-colors"
             >
               WhatsApp
             </a>
-            <UserAccess className="text-sm font-medium text-white/90 hover:text-white transition-colors" />
+            <UserAccess className="whitespace-nowrap text-sm font-medium text-white/90 hover:text-white transition-colors" />
             <Link
               href="/empezar"
-              className="bg-white text-black px-5 py-2.5 text-sm font-medium hover:bg-white/90 transition-colors"
+              className="whitespace-nowrap bg-white text-black px-5 py-2.5 text-sm font-medium hover:bg-white/90 transition-colors"
             >
               Mi página en 72 h
             </Link>
@@ -122,7 +126,7 @@ export function Header() {
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
-              <Button variant="secondary" size="icon" className="lg:hidden">
+              <Button variant="secondary" size="icon" className="xl:hidden">
                 <Menu className="h-6 w-6" />
                 <span className="sr-only">Abrir menú</span>
               </Button>

@@ -19,7 +19,13 @@ const opcionales = [
   { name: "dominio", label: "Dominio que quisieras", placeholder: "Ej. dentalsonrisa.com" },
 ] as const;
 
-export function EmpezarForm() {
+const paquetes = {
+  express: { nombre: "Express", detalle: "$3,500 · 72 horas", saludo: "Hola, quiero mi Página Express en 72 horas." },
+  plus: { nombre: "Express Plus", detalle: "$5,000 · 5 días", saludo: "Hola, quiero mi página Express Plus (5 días hábiles)." },
+} as const;
+
+export function EmpezarForm({ plus = false }: { plus?: boolean }) {
+  const [paquete, setPaquete] = useState<keyof typeof paquetes>(plus ? "plus" : "express");
   const [v, setV] = useState<Record<string, string>>({});
   const [textos, setTextos] = useState("");
   const [mas, setMas] = useState(false);
@@ -29,7 +35,7 @@ export function EmpezarForm() {
 
   const linea = (label: string, key: string) => `• ${label}: ${v[key]?.trim() || "—"}`;
   const mensaje = [
-    "Hola, quiero mi Página Express en 72 horas. Estos son mis datos:",
+    `${paquetes[paquete].saludo} Estos son mis datos:`,
     linea("Giro", "giro"),
     linea("Negocio", "negocio"),
     linea("Mi nombre", "nombre"),
@@ -52,6 +58,26 @@ export function EmpezarForm() {
       <div className="mb-2">
         <h2 className="text-2xl font-light">Cuéntanos de tu negocio</h2>
         <p className="text-sm text-muted-foreground">Toma menos de 2 minutos.</p>
+      </div>
+
+      <div className="grid grid-cols-2 gap-2" role="radiogroup" aria-label="Paquete">
+        {(Object.keys(paquetes) as (keyof typeof paquetes)[]).map((k) => (
+          <button
+            key={k}
+            type="button"
+            role="radio"
+            aria-checked={paquete === k}
+            onClick={() => setPaquete(k)}
+            className={`border px-4 py-3 text-left transition-colors ${
+              paquete === k ? "border-foreground bg-foreground text-background" : "border-border hover:border-foreground"
+            }`}
+          >
+            <span className="block text-sm font-medium">{paquetes[k].nombre}</span>
+            <span className={`block text-xs ${paquete === k ? "text-background/70" : "text-muted-foreground"}`}>
+              {paquetes[k].detalle}
+            </span>
+          </button>
+        ))}
       </div>
 
       {requeridos.map((c) => (

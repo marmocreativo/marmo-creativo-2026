@@ -47,7 +47,7 @@ export const metadata = {
 
 const heroServices = [
   { icon: Briefcase, title: "Branding completo", price: "Desde $3,000" },
-  { icon: SiInstagram, title: "Redes sociales", price: "Desde $1,500/mes" },
+  { icon: SiInstagram, title: "Redes sociales", price: "Desde $2,200/mes" },
   { icon: Printer, title: "Material gráfico", price: "Cotización personalizada" },
 ];
 
@@ -106,9 +106,9 @@ export default function Page() {
     <>
       <PageHero
         bg="/images/grafico_bg.jpg"
-        eyebrow="Diseño gráfico profesional"
-        title="Tu marca merece diseños que impacten."
-        intro="Creamos identidades visuales memorables, contenido para redes sociales y soluciones gráficas que hacen que tu marca destaque."
+        eyebrow="Diseño gráfico"
+        title="Tu marca, bien hecha desde el logo hasta el post."
+        intro="Logotipos, identidad completa, contenido para redes e impresos. Y como también programamos, tu marca llega igual de bien a tu página web."
         actions={
           <a href="#trabajos" className={btnLight}>
             Ver nuestros trabajos
@@ -134,8 +134,8 @@ export default function Page() {
 
       <Section bg="bg-white" id="trabajos">
         <SectionHeader
-          title="Nuestros trabajos de diseño"
-          text="Una muestra de proyectos reales que reflejan la calidad de nuestros diseños."
+          title="Algunos trabajos recientes"
+          text="Logotipos, redes e impresos para marcas como Sonora Santanera, CES Energy y Capetillo Producciones."
         />
         <CarruselPortafolio categoria="diseno-grafico" className="mt-16" />
       </Section>
@@ -143,7 +143,7 @@ export default function Page() {
       <SplitSection
         bg="bg-neutral-100"
         title="Branding completo desde $3,000"
-        text="Creamos la identidad visual completa de tu marca, pensada para conectar con tu audiencia. Entrega: 10-15 días."
+        text="Logo, colores, tipografías, papelería y manual de uso, listo para aplicarse en tu página, tus redes y tus impresos. Entrega: 10-15 días."
         extra={
           <a
             href={whatsappLink("Hola, quisiera mi branding completo")}
@@ -166,15 +166,15 @@ export default function Page() {
       <Section bg="bg-white">
         <SectionHeader
           title="Paquetes para redes sociales"
-          text="Contenido visual profesional que hace crecer tu presencia digital."
+          text="Diseño mensual para tus redes, hecho por quien ya conoce tu marca."
         />
         <PlansTable plans={socialPlans} />
       </Section>
 
       <CtaBand
         bg="bg-neutral-100"
-        title="¿Listo para destacar visualmente?"
-        text="Tu marca merece diseños que generen impacto. Empecemos a crear algo extraordinario juntos."
+        title="¿Cómo se ve hoy tu marca?"
+        text="Mándanos tu logo actual (si tienes) y te decimos qué haríamos con él."
         cta="Empezar ahora"
         href={whatsappLink("Hola, quisiera empezar mi proyecto de diseño")}
       />

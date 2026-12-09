@@ -24,7 +24,8 @@ import { SiWhatsapp } from "@icons-pack/react-simple-icons";
 import { HeroVideo } from "@/components/home/hero-video";
 import { Faq } from "@/components/seo/faq";
 import { TestimonialsSlider } from "@/components/home/testimonials-slider";
-import { faqsOferta, whatsappLink } from "@/lib/seo/oferta";
+import { faqsOferta, paquetesWeb, whatsappLink } from "@/lib/seo/oferta";
+import { testimonios } from "@/lib/testimonios";
 import { giros } from "@/lib/seo/giros";
 import { ciudades } from "@/lib/seo/ciudades";
 
@@ -42,105 +43,24 @@ export const metadata: Metadata = {
 };
 
 const beneficios = [
-  { icon: Globe, title: "Página profesional", description: "Diseño adaptado a tu giro y a tu marca, optimizado para celular." },
-  { icon: MapPin, title: "Google Maps incluido", description: "Alta u optimización de tu perfil para que te encuentren por zona." },
-  { icon: MessageCircle, title: "WhatsApp y formulario", description: "Tus clientes te escriben con un toque, sin perder mensajes." },
-  { icon: ShieldCheck, title: "Hosting, dominio y SSL", description: "El primer año va incluido. Renovación: $1,500 MXN al año." },
-  { icon: Clock, title: "Garantía de 72 horas", description: "Si no está lista en 72 horas hábiles, no la pagas." },
-  { icon: Rocket, title: "Una ronda de cambios", description: "Ajustamos lo que necesites antes de publicar, sin costo extra." },
+  { icon: Globe, title: "Una página que da confianza", description: "Diseñada para tu giro, con tu logo, tus fotos y tus colores. Se ve bien en el celular, que es donde te van a ver." },
+  { icon: MapPin, title: "Apareces en Google Maps", description: "Damos de alta o arreglamos tu perfil para que salgas cuando busquen “cerca de mí”." },
+  { icon: MessageCircle, title: "Te escriben en un toque", description: "Botón de WhatsApp y formulario. Ningún cliente se queda con la duda." },
+  { icon: ShieldCheck, title: "Hosting, dominio y candado SSL", description: "El primer año va incluido. Después renuevas en $1,500 MXN al año. Nada más." },
+  { icon: Clock, title: "Lista en 72 horas hábiles", description: "Con tu información completa y tu pago, en 3 días hábiles tu página está en línea." },
+  { icon: Rocket, title: "Una ronda de ajustes", description: "La revisas, nos mandas todos tus cambios juntos y los aplicamos antes de publicar." },
 ];
 
 const condiciones = [
-  {
-    title: "Información completa desde el inicio",
-    description: "Logo, textos, fotos, horarios y datos de contacto, todo en el formulario de brief. Es lo que más tiempo ahorra.",
-  },
-  {
-    title: "Plantilla probada por giro",
-    description: "No diseñamos desde cero: adaptamos una estructura que ya funciona para tu tipo de negocio.",
-  },
-  {
-    title: "Pago confirmado",
-    description: "El reloj de las 72 horas hábiles arranca cuando recibimos tu pago, para dedicarte el tiempo completo.",
-  },
-  {
-    title: "Una persona al frente de tu proyecto",
-    description: "Hablas directo con quien diseña y publica tu página. Sin intermediarios ni juntas de más.",
-  },
-  {
-    title: "Respuestas ágiles de tu parte",
-    description: "Si necesitamos aclarar algo, tu respuesta en el mismo día mantiene el plazo. Te avisamos de inmediato si falta algo.",
-  },
-  {
-    title: "Una sola ronda de cambios",
-    description: "Revisas la propuesta, nos mandas tus ajustes juntos y los aplicamos antes de publicar.",
-  },
+  { title: "Nos mandas todo de una vez", description: "Logo, fotos, servicios, horarios y datos de contacto. Es lo que más tiempo ahorra." },
+  { title: "Estructura probada para tu giro", description: "Sabemos qué funciona para negocios como el tuyo y lo adaptamos a tu marca, tus fotos y tus textos." },
+  { title: "El reloj arranca con tu pago", description: "Desde que confirmamos tu pago y tu información, cuentan las 72 horas hábiles." },
+  { title: "Hablas con quien la hace", description: "Sin intermediarios. Quien te contesta el WhatsApp es quien diseña tu página." },
+  { title: "Respuestas el mismo día", description: "Si tenemos una duda y nos respondes rápido, el plazo se mantiene." },
+  { title: "Una ronda de ajustes", description: "Revisas, juntas tus cambios y los aplicamos antes de publicar." },
 ];
 
-const tablaPrecios = [
-  {
-    name: "Express",
-    badge: "Más popular",
-    price: "$3,500",
-    note: "Pago único · incluye hosting y dominio .com el primer año",
-    lead: "Qué incluye:",
-    items: [
-      "1 página con plantilla de tu giro",
-      "Entrega en 72 horas hábiles",
-      "Alta u optimización de Google Maps",
-      "Botón de WhatsApp y formulario",
-      "Hosting + dominio .com el primer año",
-      "Certificado SSL",
-      "1 ronda de cambios",
-    ],
-    cta: "Empezar con Express",
-    href: "/empezar",
-  },
-  {
-    name: "Express Plus",
-    price: "$5,000",
-    note: "Pago único · incluye hosting y dominio .com el primer año",
-    lead: "Todo lo de Express, más:",
-    items: [
-      "Hasta 5 secciones",
-      "Galería de fotos",
-      "Blog básico",
-      "SEO local básico",
-      "Entrega en 5 días",
-    ],
-    cta: "Quiero Express Plus",
-    href: "/empezar",
-  },
-  {
-    name: "Sitio Corporativo",
-    price: "$7,000",
-    note: "Pago único · hosting y dominio se cotizan aparte",
-    lead: "Diseño a la medida:",
-    items: [
-      "Varias secciones con diseño propio",
-      "Estructura sólida para tu empresa",
-      "Optimización de velocidad",
-      "Entrega en 3-4 semanas",
-    ],
-    cta: "Ver Sitio Corporativo",
-    href: "/paginas-web/sitio-corporativo",
-  },
-  {
-    name: "Proyectos a medida",
-    price: "$8,000+",
-    note: "Se cotiza según el alcance",
-    lead: "Para necesidades específicas:",
-    items: [
-      "WordPress",
-      "Tienda en línea (e-commerce)",
-      "CMS y sistemas a medida",
-      "Mantenimiento web",
-      "Entrega en 4-6 semanas",
-    ],
-    cta: "Ver todos los servicios",
-    href: "/paginas-web",
-  },
-];
+const tablaPrecios = paquetesWeb;
 
 
 
@@ -150,43 +70,20 @@ const statsAbout = [
   { value: "420+", unit: "proyectos", description: "Sitios, sistemas y materiales de diseño entregados." },
 ];
 
-const stats = [
-  { value: "15+", label: "Años de Experiencia" },
-  { value: "140+", label: "Clientes Satisfechos" },
-  { value: "420+", label: "Proyectos Completados" },
-];
+
 
 const serviciosLista = [
   { label: "Sitios corporativos", href: "/paginas-web/sitio-corporativo" },
-  { label: "Tiendas en línea (e-commerce)", href: "/paginas-web/ecommerce" },
+  { label: "Tiendas en línea", href: "/paginas-web/ecommerce" },
   { label: "Sitios en WordPress", href: "/paginas-web/wordpress" },
-  { label: "CMS y sistemas web a medida", href: "/paginas-web/cms-custom" },
-  { label: "Software y apps a la medida", href: "/desarrollo-software" },
+  { label: "Sistemas a medida", href: "/paginas-web/cms-custom" },
+  { label: "Software y automatizaciones", href: "/desarrollo-software" },
   { label: "Diseño gráfico e identidad", href: "/diseno-grafico" },
-  { label: "Outsourcing creativo", href: "/outsourcing" },
+  { label: "Desarrollo para agencias", href: "/outsourcing" },
   { label: "Mantenimiento web", href: "/paginas-web/mantenimiento" },
 ];
 
-const testimonials = [
-  {
-    image: "/images/wordpress/capetillo.png",
-    company: "Capetillo Producciones",
-    name: "Alberto Capetillo",
-    quote: "Rediseñaron nuestro sitio desde cero después de perder el dominio anterior. Hoy tenemos más de 300 artistas posicionados y generamos más de 30 leads al mes.",
-  },
-  {
-    image: "/images/corporativo/geneticlab.png",
-    company: "Genetic Lab",
-    name: "Leopoldo Maciel",
-    quote: "No solo rediseñaron nuestras páginas: desarrollaron herramientas a la medida para nuestros procesos internos. Eso fue lo que realmente cambió la forma en que operamos.",
-  },
-  {
-    image: "/images/custom/review.png",
-    company: "TOEIC MX",
-    name: "Antonio Pérez Martínez",
-    quote: "Rediseñaron y actualizaron nuestro sitio, lo posicionaron correctamente y hoy recibimos más de 3 mil visitas al mes.",
-  },
-];
+const testimonials = testimonios;
 
 export default function Page() {
   return (
@@ -204,7 +101,7 @@ export default function Page() {
         <div className="flex-1 flex items-center pt-28 pb-12">
           <div className="max-w-7xl mx-auto px-6 w-full">
             <p className="text-xs sm:text-sm font-medium tracking-wide text-white/80 mb-4 sm:mb-6">
-              Hosting y dominio el primer año incluidos · Garantía de 72 horas
+              Hosting y dominio el primer año incluidos · Precio fijo
             </p>
 
             <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-semibold leading-[1.02] tracking-tight max-w-4xl">
@@ -212,8 +109,9 @@ export default function Page() {
             </h1>
 
             <p className="mt-6 sm:mt-8 text-lg sm:text-xl text-white/85 max-w-xl leading-relaxed">
-              Desde <strong className="text-white">$3,500 MXN</strong>, con alta en Google Maps.
-              Si no está lista en 72 horas hábiles, no la pagas.
+              Página profesional + perfil de Google Maps por{" "}
+              <strong className="text-white">$3,500 MXN</strong>, pago único. La diseña y la publica
+              Manuel Marmolejo, diseñador con 15 años de oficio. Hablas directo con él, no con un call center.
             </p>
 
             <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
@@ -221,7 +119,7 @@ export default function Page() {
                 href="/empezar"
                 className="inline-flex items-center justify-center gap-3 bg-white text-black px-7 py-4 text-base font-medium hover:bg-white/90 transition-colors w-full sm:w-auto"
               >
-                Empezar mi página
+                Quiero mi página esta semana
                 <ChevronRight className="w-4 h-4" />
               </Link>
               <a
@@ -241,14 +139,14 @@ export default function Page() {
         <div className="border-t border-white/15 bg-black/30 backdrop-blur-sm">
           <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-8 text-xs font-medium tracking-[0.2em] uppercase text-white/70">
-              <span>Con la confianza de 140+ clientes en todo México</span>
-              <span>15+ años de experiencia</span>
+              <span>+140 negocios en todo México</span>
+              <span>15 años diseñando y programando</span>
             </div>
             <a
               href="#testimonios"
               className="inline-flex items-center justify-center border border-white/70 px-5 py-3 text-sm font-medium hover:bg-white hover:text-black transition-colors"
             >
-              Nuestros clientes
+              Ver lo que opinan
             </a>
           </div>
         </div>
@@ -261,20 +159,20 @@ export default function Page() {
           <div className="lg:sticky lg:top-28">
             <div className="flex items-center gap-2 text-sm text-muted-foreground mb-5">
               <MapPin className="w-5 h-5 text-primary" />
-              Tu negocio en Google
+              Qué recibes
             </div>
             <h2 className="text-4xl md:text-5xl font-light leading-tight text-foreground mb-6">
-              Tu negocio en Google
+              Todo para que te encuentren,
               <br />
-              en 72 horas
+              por $3,500
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Tus clientes te buscan en Google antes de llamar. Te entregamos una página web
-              profesional y tu perfil de Google Maps listos en 72 horas, por un precio fijo.
+              Antes de llamarte, tus clientes te buscan en Google. Si no apareces, le llaman al de junto.
+              Te entregamos página y perfil de Google Maps listos en 72 horas hábiles, por un precio fijo.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-              <strong className="text-foreground font-semibold">$3,500 MXN</strong> pago único, con el
-              primer año de hosting y dominio incluidos.
+              <strong className="text-foreground font-semibold">$3,500 MXN</strong>, pago único. El primer
+              año de hosting y dominio .com corre por nuestra cuenta.
             </p>
             <Link
               href="/empezar"
@@ -312,28 +210,26 @@ export default function Page() {
           <div className="lg:sticky lg:top-28">
             <div className="flex items-center gap-2 text-sm text-muted-foreground mb-5">
               <Clock className="w-5 h-5 text-primary" />
-              Cómo lo logramos
+              Cómo es posible
             </div>
             <h2 className="text-4xl md:text-5xl font-light leading-tight text-foreground mb-6">
-              72 horas es posible
+              ¿Por qué 3 días
               <br />
-              cuando se cumplen
-              <br />
-              las condiciones
+              y no 3 semanas?
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              No es magia ni prisa: es proceso. Trabajamos con plantillas probadas para cada giro
-              y un solo responsable por proyecto, así que tu página se arma sobre una base que ya
-              funciona en lugar de empezar de cero.
+              Porque no empezamos en blanco. Para cada giro ya tenemos una estructura probada: qué
+              secciones van, en qué orden y qué necesita ver tu cliente para escribirte. Sobre esa base
+              ponemos tu marca, tus fotos y tus servicios. ¿Necesitas algo diseñado desde cero? Para eso
+              está el Sitio Corporativo.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Lo único que necesitamos de ti es tu información completa y tu pago. En cuanto los
-              recibimos empiezan a correr las 72 horas hábiles: diseñamos, configuramos tu perfil
-              de Google Maps y te mandamos la propuesta para revisión.
+              Así el tiempo se va en lo que importa, que tu página se vea como tu negocio, y no en
+              reinventar un menú. De ti solo necesitamos tu información completa y tu pago; con eso
+              arrancan las 72 horas hábiles.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Si todo está en orden, tu negocio sale en línea en tiempo récord. Y si por nuestra
-              parte no llegamos a tiempo, no la pagas.
+              Si falta algo, te avisamos de inmediato para no perder tiempo.
             </p>
           </div>
 
@@ -361,19 +257,18 @@ export default function Page() {
             <div>
               <div className="flex items-center gap-2 text-sm text-muted-foreground mb-5">
                 <FileText className="w-5 h-5 text-primary" />
-                Precios claros
+                Precios fijos
               </div>
               <h2 className="text-4xl md:text-5xl font-light leading-tight text-foreground">
-                Un precio fijo, sin
+                Pagas una vez.
                 <br />
-                mensualidades ocultas
+                Sin mensualidades.
               </h2>
             </div>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Pagas una vez y el primer año de hosting y dominio .com viene incluido en Express y
-              Express Plus. Después solo renuevas cada año: $1,500 MXN con .com o $2,000 MXN con
-              .com.mx o .mx. Y si tu proyecto es más grande, tienes un paquete para cada etapa de tu
-              negocio.
+              Express y Express Plus incluyen el primer año de hosting y dominio .com. Después renuevas
+              una vez al año: $1,500 MXN (.com) o $2,000 MXN (.com.mx / .mx). Si tu negocio crece,
+              ampliamos tu página y te descontamos lo que ya pagaste.
             </p>
           </div>
 
@@ -392,7 +287,7 @@ export default function Page() {
                 <div className="flex flex-col flex-1 px-6 py-6">
                   <div className="text-5xl font-light text-foreground">
                     {p.price}
-                    <span className="ml-2 text-base text-muted-foreground">MXN</span>
+                    <span className="ml-2 text-base text-muted-foreground">{p.unit ?? "MXN"}</span>
                   </div>
                   <p className="mt-2 text-xs text-muted-foreground min-h-[32px]">{p.note}</p>
 
@@ -435,18 +330,26 @@ export default function Page() {
       {/* Acerca de */}
       <section className="relative py-20 md:py-28 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-6">
-          <p className="text-3xl md:text-5xl font-light leading-[1.2] max-w-4xl">
-            <span className="text-foreground">
-              Marmo Creativo es un estudio digital creado por L.D.G. Manuel Marmolejo (Marmo).{" "}
-            </span>
-            <span className="text-foreground/40">
-              Diseñador gráfico y desarrollador fullstack con más de 15 años trabajando con empresas
-              de todos los tamaños. Un equipo pequeño que te da trato directo y diseño a medida.
-            </span>
-          </p>
+          <div className="flex flex-col md:flex-row md:items-start gap-8 md:gap-12">
+            <Image
+              src="/images/avatar.jpg"
+              alt="Manuel Marmolejo, fundador de Marmo Creativo"
+              width={160}
+              height={160}
+              className="w-28 h-28 md:w-40 md:h-40 rounded-full object-cover shrink-0"
+            />
+            <p className="text-3xl md:text-5xl font-light leading-[1.2] max-w-4xl">
+              <span className="text-foreground">Detrás de Marmo Creativo estoy yo, Manuel Marmolejo. </span>
+              <span className="text-foreground/40">
+                Soy diseñador gráfico y programador, y llevo más de 15 años haciendo sitios, sistemas y
+                marcas para empresas de todos los tamaños. Cuando me escribes, te contesto yo. Cuando hay
+                que hacer un cambio, lo hago yo.
+              </span>
+            </p>
+          </div>
 
           <div className="mt-16 md:mt-24 flex flex-col sm:flex-row sm:justify-between gap-2 text-xs tracking-[0.15em] uppercase text-muted-foreground">
-            <span>Trato personal · Diseño a medida · Soluciones modernas</span>
+            <span>Trato directo · Precios fijos · Plazos que se cumplen</span>
             <span>Desde 2025 como Marmo Creativo</span>
           </div>
           <div className="mt-4 border-t border-border" />
@@ -471,7 +374,7 @@ export default function Page() {
       <section id="servicios" className="relative py-24 md:py-32 bg-stone-100 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-[minmax(0,2fr)_minmax(0,7fr)_minmax(0,2fr)] gap-10 lg:gap-12 items-center">
           <p className="text-sm text-muted-foreground max-w-[14rem]">
-            ¿Y si necesitas algo más grande? Para proyectos de mayor alcance, también hacemos
+            ¿Tu proyecto es más grande? También hacemos:
           </p>
 
           <ul className="space-y-1 md:space-y-2">
@@ -505,10 +408,10 @@ export default function Page() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="mb-12 md:mb-16 max-w-3xl">
             <h2 className="text-4xl md:text-5xl font-light leading-tight text-foreground mb-4">
-              Empresas que ya confiaron en nosotros
+              Lo que dicen quienes ya trabajaron con nosotros
             </h2>
             <p className="text-lg text-muted-foreground">
-              No son maquetas ni casos hipotéticos. Son resultados reales de negocios reales.
+              Con nombre, apellido y sitio en línea. Puedes visitarlos.
             </p>
           </div>
           <TestimonialsSlider items={testimonials} />

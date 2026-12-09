@@ -4,23 +4,21 @@ import { CATEGORIAS_WEB } from "@/lib/portafolio-categorias";
 import {
   ArrowUpRight,
   ChevronRight,
+  Clock,
   FileText,
+  PenTool,
   RefreshCw,
-  Shield,
   ShoppingCart,
-  Star,
-  Users,
-  Zap,
 } from "lucide-react";
 import { SiWhatsapp } from "@icons-pack/react-simple-icons";
 import { PageHero } from "@/components/site/service-page";
-import { btnLight, CtaBand, IconCard, PlansTable, Section, SectionHeader, SplitSection, type Plan } from "@/components/site/blocks";
+import { btnLight, cardClass, CtaBand, PlansTable, Section, SectionHeader, SplitSection, type Plan } from "@/components/site/blocks";
 import { whatsappLink } from "@/lib/seo/oferta";
 
 export const metadata = {
   title: "Páginas Web Profesionales | Marmo Creativo",
   description:
-    "Landing pages, sitios corporativos, WordPress, e-commerce, CMS a medida y mantenimiento web. Soluciones a la medida de tu negocio, en Marmo Creativo.",
+    "Página Express en 72 horas desde $3,500, sitios corporativos, WordPress, tiendas en línea, sistemas a medida y mantenimiento web. Hablas directo con quien hace tu página.",
   keywords: [
     "páginas web México",
     "desarrollo web profesional CDMX",
@@ -31,7 +29,7 @@ export const metadata = {
   openGraph: {
     title: "Páginas Web Profesionales | Marmo Creativo",
     description:
-      "Landing pages, sitios corporativos, WordPress, e-commerce, CMS a medida y mantenimiento web.",
+      "Página Express en 72 horas, sitios corporativos, WordPress, tiendas en línea, sistemas a medida y mantenimiento web.",
     siteName: "Marmo Creativo",
     locale: "es_MX",
     type: "website",
@@ -48,46 +46,58 @@ export const metadata = {
     card: "summary_large_image",
     title: "Páginas Web Profesionales",
     description:
-      "Desde landing pages hasta sistemas a medida. Soluciones para cada tipo de negocio.",
+      "¿Rápido o a la medida? Desde $3,500 en 72 horas hasta sistemas a medida.",
   },
   alternates: {
     canonical: "/paginas-web",
   },
 };
 
-const whyUs = [
-  { icon: Zap, title: "Velocidad optimizada", description: "Carga rápida garantizada para mejor experiencia de usuario" },
-  { icon: Shield, title: "Seguridad total", description: "SSL certificado y protección contra amenazas" },
-  { icon: Users, title: "Fácil de usar", description: "Interfaces intuitivas que cualquiera puede manejar" },
-  { icon: Star, title: "Soporte continuo", description: "Asistencia técnica cuando la necesites" },
+const caminos = [
+  {
+    icon: Clock,
+    title: "Página Express",
+    meta: "Desde $3,500 · 72 horas",
+    text: "Estructura probada para tu giro, con tu marca. Ideal si hoy no tienes página o la que tienes no sirve.",
+    href: "/precios",
+    cta: "Ver precios",
+  },
+  {
+    icon: PenTool,
+    title: "A la medida",
+    meta: "Desde $7,000 · 3-6 semanas",
+    text: "Diseño desde cero, WordPress, tiendas en línea y sistemas. Para empresas que necesitan algo propio.",
+    href: "#paquetes",
+    cta: "Ver paquetes",
+  },
 ];
 
 const featuredPackages: Plan[] = [
   {
-    name: "Landing Page",
-    price: "$5,000",
+    name: "Página Express",
+    badge: "Más popular",
+    price: "$3,500",
     unit: "MXN",
-    note: "Entrega: 2 semanas",
-    lead: "Una sola página, bien hecha, para negocios que necesitan resolver su presencia en línea de forma simple y directa.",
+    note: "Entrega: 72 horas hábiles",
+    lead: "Una página con estructura probada para tu giro, Google Maps, WhatsApp y el primer año de hosting y dominio incluidos.",
     cta: "Ver detalles",
-    href: "/paginas-web/landing-pages",
-  },
-  {
-    name: "Sitio Corporativo",
-    badge: "Más elegido",
-    price: "$7,000",
-    unit: "MXN",
-    note: "Entrega: 3-4 semanas",
-    lead: "Estructura completa con varias secciones, pensado para empresas con trayectoria que necesitan respaldar su presencia.",
-    cta: "Ver detalles",
-    href: "/paginas-web/sitio-corporativo",
+    href: "/precios",
     featured: true,
   },
   {
-    name: "CMS Personalizado",
+    name: "Sitio Corporativo",
+    price: "$7,000",
+    unit: "MXN",
+    note: "Entrega: 3-4 semanas",
+    lead: "Diseñado desde cero, con varias secciones, para empresas que ya crecieron y necesitan explicar bien lo que hacen.",
+    cta: "Ver detalles",
+    href: "/paginas-web/sitio-corporativo",
+  },
+  {
+    name: "Sistemas a medida",
     price: "A medida",
     note: "Entrega: según alcance",
-    lead: "Sistemas construidos 100% a la medida cuando tu negocio tiene procesos que ninguna solución estándar resuelve.",
+    lead: "Cuando tu negocio tiene procesos que ninguna herramienta estándar resuelve: citas, usuarios, inventarios, reportes.",
     cta: "Ver detalles",
     href: "/paginas-web/cms-custom",
   },
@@ -95,7 +105,7 @@ const featuredPackages: Plan[] = [
 
 const secondaryPackages = [
   { icon: FileText, title: "WordPress", price: "$8,000", delivery: "4 semanas", href: "/paginas-web/wordpress" },
-  { icon: ShoppingCart, title: "E-commerce", price: "$20,000", delivery: "5-6 semanas", href: "/paginas-web/ecommerce" },
+  { icon: ShoppingCart, title: "Tienda en línea", price: "$20,000", delivery: "5-6 semanas", href: "/paginas-web/ecommerce" },
   { icon: RefreshCw, title: "Mantenimiento", price: "Desde $800/mes", delivery: "Planes mensuales", href: "/paginas-web/mantenimiento" },
 ];
 
@@ -104,9 +114,9 @@ export default function Page() {
     <>
       <PageHero
         bg="/images/web_bg.jpg"
-        eyebrow="Páginas web profesionales"
-        title="Tu presencia digital profesional."
-        intro="Creamos sitios web que convierten visitantes en clientes. Desde landing pages hasta sistemas a medida, tenemos la solución correcta para tu negocio."
+        eyebrow="Páginas web"
+        title="¿Rápido o a la medida? Tú eliges."
+        intro="Si necesitas aparecer en Google ya, tienes la Página Express en 72 horas. Si tu empresa necesita un sitio diseñado desde cero, una tienda o un sistema, lo hacemos a la medida. En los dos casos hablas directo con quien lo hace."
         actions={
           <>
             <a href="#paquetes" className={btnLight}>
@@ -128,18 +138,27 @@ export default function Page() {
 
       <SplitSection
         bg="bg-white"
-        title="¿Por qué elegir nuestros sitios web?"
-        text="Cada sitio que creamos está pensado para generar resultados reales para tu negocio."
+        title="Dos caminos, el mismo trato"
+        text="La diferencia está en el tiempo y en qué tan desde cero se diseña. El trato directo, los precios fijos y los plazos claros son iguales en los dos."
       >
         <div className="grid sm:grid-cols-2 gap-5">
-          {whyUs.map((w) => (
-            <IconCard key={w.title} {...w} />
+          {caminos.map((c) => (
+            <Link key={c.title} href={c.href} className={`${cardClass} group flex flex-col`}>
+              <c.icon className="w-6 h-6 text-primary mb-4" strokeWidth={1.5} />
+              <h3 className="text-2xl font-light text-foreground">{c.title}</h3>
+              <p className="mt-1 text-sm text-primary">{c.meta}</p>
+              <p className="mt-4 text-sm text-muted-foreground leading-relaxed flex-1">{c.text}</p>
+              <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-foreground group-hover:text-primary transition-colors">
+                {c.cta}
+                <ChevronRight className="w-4 h-4" />
+              </span>
+            </Link>
           ))}
         </div>
       </SplitSection>
 
       <Section bg="bg-neutral-100" id="paquetes">
-        <SectionHeader title="Nuestros paquetes" text="Soluciones pensadas para cada etapa de tu negocio." />
+        <SectionHeader title="Nuestros paquetes" text="Precio fijo y plazo claro en cada uno. Si tu negocio crece, te descontamos lo que ya pagaste." />
         <PlansTable plans={featuredPackages} />
 
         <div className="mt-8 rounded-xl border border-foreground/80 bg-white overflow-hidden">
@@ -165,9 +184,9 @@ export default function Page() {
         </div>
 
         <p className="mt-6 text-sm text-muted-foreground">
-          ¿Prefieres algo rápido y económico?{" "}
+          ¿Quieres comparar todo lado a lado?{" "}
           <Link href="/precios" className="text-primary underline underline-offset-4">
-            Mira la Página Express en 72 horas desde $3,500 MXN
+            Ve la tabla completa de precios
           </Link>
           .
         </p>
@@ -176,10 +195,10 @@ export default function Page() {
 
       <CtaBand
         bg="bg-white"
-        title="¿Necesitas algo diferente?"
-        text="Cada proyecto es único. Platiquemos sobre tus necesidades específicas y encontremos la solución correcta para tu negocio."
-        cta="Contactar ahora"
-        href={whatsappLink("Hola, quisiera platicar sobre mi proyecto")}
+        title="¿No sabes cuál te conviene?"
+        text="Cuéntanos qué vende tu negocio y a quién. Te decimos en un mensaje qué paquete te sirve, aunque sea el más barato."
+        cta="Pregúntanos por WhatsApp"
+        href={whatsappLink("Hola, no sé qué paquete me conviene. Mi negocio es:")}
       />
     </>
   );

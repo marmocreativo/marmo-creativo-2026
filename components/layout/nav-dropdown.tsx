@@ -23,7 +23,7 @@ export function NavDropdown({ label, items }: NavDropdownProps) {
       onMouseEnter={() => setOpen(true)}
       onMouseLeave={() => setOpen(false)}
     >
-      <button className="flex items-center gap-1 text-sm font-medium text-white/90 hover:text-white transition-colors">
+      <button className="flex items-center gap-1 whitespace-nowrap text-sm font-medium text-white/90 hover:text-white transition-colors">
         {label}
         <ChevronDown className="h-4 w-4" />
       </button>

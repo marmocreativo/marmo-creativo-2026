@@ -77,8 +77,8 @@ export default function Page() {
 
       <CtaBand
         bg="bg-white"
-        title="¿Necesitas algo específico?"
-        text="Si no encuentras lo que necesitas, podemos crear una herramienta personalizada para ti: hecha a tu medida, con entrega rápida y precio justo."
+        title="¿Te sirve algo que no está aquí?"
+        text="Dinos qué herramienta necesitas para tu negocio y vemos si la hacemos."
         cta="Solicitar cotización"
         href={whatsappLink("Hola, quisiera cotizar una herramienta personalizada")}
       />

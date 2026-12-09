@@ -89,8 +89,8 @@ Hábiles, es decir, días laborales. Empiezan al recibir pago e información com
 ### ¿Y si no tengo fotos ni textos?
 Podemos ayudarte a ordenar y pulir lo que tengas; la redacción desde cero y las sesiones de foto no están incluidas en el paquete express y se cotizan aparte.
 
-### ¿Qué pasa si no queda lista a tiempo?
-En nuestra oferta express, si no está lista en las 72 horas hábiles acordadas, no se paga.
+### ¿Qué pasa si falta información?
+El plazo de 72 horas hábiles corre desde que recibimos tu pago y tu información completa. Si falta algo, te avisamos de inmediato para no perder tiempo.
 
 ### ¿La página se verá igual que la de mi competencia?
 Parte de una plantilla de tu giro, pero se adapta con tu logo, colores, textos y fotos. Si necesitas algo totalmente único, existen opciones de diseño a la medida.
