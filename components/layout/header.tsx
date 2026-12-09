@@ -21,7 +21,6 @@ const paginasWebItems = [
   { label: "WordPress", href: "/paginas-web/wordpress" },
   { label: "A medida", href: "/paginas-web/a-medida" },
   { label: "Mantenimiento y Seguridad", href: "/paginas-web/mantenimiento" },
-  { label: "Comparar precios", href: "/precios" },
 ];
 
 const otrosServiciosItems = [
@@ -44,6 +43,7 @@ const grupos = [
 ];
 
 const enlaces = [
+  { label: "Precios", href: "/precios" },
   { label: "Portafolio", href: "/portafolio" },
   { label: "Blog", href: "/blog" },
 ];
@@ -70,18 +70,18 @@ export function Header() {
       <div className="max-w-7xl mx-auto flex items-center justify-between h-20 px-6 gap-6">
         {/* Izquierda: logo + navegación */}
         <div className="flex items-center gap-6 xl:gap-10">
-          <Link href="/" className="flex items-center">
+          <Link href="/" className="flex items-center shrink-0">
             <Image
               src="/images/logo.svg"
               alt="Marmo Creativo"
               width={140}
               height={40}
-              className="h-9 w-auto"
+              className="h-9 w-auto max-w-none"
               priority
             />
           </Link>
 
-          <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-7">
             {grupos.map((g) => (
               <NavDropdown key={g.label} label={g.label} items={g.items} />
             ))}
@@ -100,12 +100,12 @@ export function Header() {
 
         {/* Derecha: WhatsApp + CTA (desktop) y hamburguesa (móvil) */}
         <div className="flex items-center justify-end gap-2">
-          <div className="hidden lg:flex items-center gap-6">
+          <div className="hidden lg:flex items-center gap-4 xl:gap-6">
             <a
               href="https://wa.me/525523995604"
               target="_blank"
               rel="noopener noreferrer"
-              className="whitespace-nowrap text-sm font-medium text-white/90 hover:text-white transition-colors"
+              className="hidden xl:inline whitespace-nowrap text-sm font-medium text-white/90 hover:text-white transition-colors"
             >
               WhatsApp
             </a>
