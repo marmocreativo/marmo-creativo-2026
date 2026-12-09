@@ -4,7 +4,7 @@ export const CATEGORIAS_BLOG = [
     { slug: "seo-local", nombre: "SEO y presencia local", servicio: { href: "/precios", texto: "Ver paquetes y precios" } },
     { slug: "desarrollo-software", nombre: "Software a la medida", servicio: { href: "/desarrollo-software", texto: "Conocer el desarrollo de software a la medida" } },
     { slug: "diseno-grafico", nombre: "Diseño gráfico", servicio: { href: "/diseno-grafico", texto: "Ver el servicio de diseño gráfico" } },
-    { slug: "emprendedores", nombre: "Para emprendedores", servicio: { href: "/para-emprendedores", texto: "Ver lo que tenemos para emprendedores" } },
+    { slug: "emprendedores", nombre: "Para emprendedores", servicio: { href: "/paginas-web/express", texto: "Ver la Página Express" } },
 ] as const
 
 export const SLUGS_BLOG: string[] = CATEGORIAS_BLOG.map((c) => c.slug)

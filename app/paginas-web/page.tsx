@@ -6,30 +6,31 @@ import {
   ChevronRight,
   Clock,
   FileText,
+  Layers,
   PenTool,
-  RefreshCw,
+  ShieldCheck,
   ShoppingCart,
 } from "lucide-react";
 import { SiWhatsapp } from "@icons-pack/react-simple-icons";
 import { PageHero } from "@/components/site/service-page";
 import { btnLight, cardClass, CtaBand, PlansTable, Section, SectionHeader, SplitSection, type Plan } from "@/components/site/blocks";
-import { whatsappLink } from "@/lib/seo/oferta";
+import { paquetesWeb, whatsappLink } from "@/lib/seo/oferta";
 
 export const metadata = {
   title: "Páginas Web Profesionales | Marmo Creativo",
   description:
-    "Página Express en 72 horas desde $3,500, sitios corporativos, WordPress, tiendas en línea, sistemas a medida y mantenimiento web. Hablas directo con quien hace tu página.",
+    "Express en 72 horas por $3,500, Express Plus de 5 secciones por $5,000, WordPress desde $6,000, sitios a la medida y mantenimiento desde $500 al mes. Hablas directo con quien hace tu página.",
   keywords: [
     "páginas web México",
     "desarrollo web profesional CDMX",
-    "landing page sitio corporativo e-commerce",
+    "página web express WordPress a la medida",
     "agencia de desarrollo web",
     "diseño y desarrollo de páginas web a medida",
   ],
   openGraph: {
     title: "Páginas Web Profesionales | Marmo Creativo",
     description:
-      "Página Express en 72 horas, sitios corporativos, WordPress, tiendas en línea, sistemas a medida y mantenimiento web.",
+      "Express, Express Plus, WordPress, sitios a la medida y mantenimiento y seguridad.",
     siteName: "Marmo Creativo",
     locale: "es_MX",
     type: "website",
@@ -46,7 +47,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Páginas Web Profesionales",
     description:
-      "¿Rápido o a la medida? Desde $3,500 en 72 horas hasta sistemas a medida.",
+      "Cinco formas de tener tu página: desde $3,500 en 72 horas hasta sitios a la medida.",
   },
   alternates: {
     canonical: "/paginas-web",
@@ -54,59 +55,18 @@ export const metadata = {
 };
 
 const caminos = [
-  {
-    icon: Clock,
-    title: "Página Express",
-    meta: "Desde $3,500 · 72 horas",
-    text: "Estructura probada para tu giro, con tu marca. Ideal si hoy no tienes página o la que tienes no sirve.",
-    href: "/precios",
-    cta: "Ver precios",
-  },
-  {
-    icon: PenTool,
-    title: "A la medida",
-    meta: "Desde $7,000 · 3-6 semanas",
-    text: "Diseño desde cero, WordPress, tiendas en línea y sistemas. Para empresas que necesitan algo propio.",
-    href: "#paquetes",
-    cta: "Ver paquetes",
-  },
+  { icon: Clock, title: "Express", meta: "$3,500 · 72 horas", text: "Si necesitas aparecer en Google ya: una página diseñada a la medida, con hosting y dominio incluidos.", href: "/paginas-web/express" },
+  { icon: Layers, title: "Express Plus", meta: "$5,000 · 5 días", text: "Si tienes varios servicios que mostrar: hasta 5 secciones con contacto, galería y blog.", href: "/paginas-web/express-plus" },
+  { icon: FileText, title: "WordPress", meta: "Desde $6,000 · 4 semanas", text: "Si quieres actualizar tu sitio tú mismo, sin depender de nadie.", href: "/paginas-web/wordpress" },
+  { icon: PenTool, title: "A medida", meta: "Cotización", text: "Si tu sitio necesita hacer algo: citas, cotizadores, áreas de clientes o paneles programados desde cero.", href: "/paginas-web/a-medida" },
+  { icon: ShieldCheck, title: "Mantenimiento y Seguridad", meta: "Desde $500 al mes", text: "Si ya tienes sitio y nadie lo cuida: respaldos, actualizaciones y protección.", href: "/paginas-web/mantenimiento" },
 ];
 
-const featuredPackages: Plan[] = [
-  {
-    name: "Página Express",
-    badge: "Más popular",
-    price: "$3,500",
-    unit: "MXN",
-    note: "Entrega: 72 horas hábiles",
-    lead: "Una página con estructura probada para tu giro, Google Maps, WhatsApp y el primer año de hosting y dominio incluidos.",
-    cta: "Ver detalles",
-    href: "/precios",
-    featured: true,
-  },
-  {
-    name: "Sitio Corporativo",
-    price: "$7,000",
-    unit: "MXN",
-    note: "Entrega: 3-4 semanas",
-    lead: "Diseñado desde cero, con varias secciones, para empresas que ya crecieron y necesitan explicar bien lo que hacen.",
-    cta: "Ver detalles",
-    href: "/paginas-web/sitio-corporativo",
-  },
-  {
-    name: "Sistemas a medida",
-    price: "A medida",
-    note: "Entrega: según alcance",
-    lead: "Cuando tu negocio tiene procesos que ninguna herramienta estándar resuelve: citas, usuarios, inventarios, reportes.",
-    cta: "Ver detalles",
-    href: "/paginas-web/cms-custom",
-  },
-];
+const featuredPackages: Plan[] = paquetesWeb.map((p) => ({ ...p, unit: p.unit ?? "MXN", featured: Boolean(p.badge) }));
 
 const secondaryPackages = [
-  { icon: FileText, title: "WordPress", price: "$8,000", delivery: "4 semanas", href: "/paginas-web/wordpress" },
-  { icon: ShoppingCart, title: "Tienda en línea", price: "$20,000", delivery: "5-6 semanas", href: "/paginas-web/ecommerce" },
-  { icon: RefreshCw, title: "Mantenimiento", price: "Desde $800/mes", delivery: "Planes mensuales", href: "/paginas-web/mantenimiento" },
+  { icon: ShieldCheck, title: "Mantenimiento y Seguridad", price: "Desde $500/mes", delivery: "Sin plazo forzoso", href: "/paginas-web/mantenimiento" },
+  { icon: ShoppingCart, title: "Tienda en línea", price: "Desde $20,000", delivery: "5-6 semanas", href: "/paginas-web/ecommerce" },
 ];
 
 export default function Page() {
@@ -115,8 +75,8 @@ export default function Page() {
       <PageHero
         bg="/images/web_bg.jpg"
         eyebrow="Páginas web"
-        title="¿Rápido o a la medida? Tú eliges."
-        intro="Si necesitas aparecer en Google ya, tienes la Página Express en 72 horas. Si tu empresa necesita un sitio diseñado desde cero, una tienda o un sistema, lo hacemos a la medida. En los dos casos hablas directo con quien lo hace."
+        title="Cinco servicios. Uno es para ti."
+        intro="Todas las hace una persona, no un generador de IA, y en todas hablas directo con quien las hace. Lo que cambia es el tamaño, el tiempo y lo que tu sitio necesita hacer."
         actions={
           <>
             <a href="#paquetes" className={btnLight}>
@@ -138,8 +98,8 @@ export default function Page() {
 
       <SplitSection
         bg="bg-white"
-        title="Dos caminos, el mismo trato"
-        text="La diferencia está en el tiempo y en qué tan desde cero se diseña. El trato directo, los precios fijos y los plazos claros son iguales en los dos."
+        title="¿Cuál es para ti?"
+        text="Elige según lo que necesitas hoy. Si tu negocio crece, pasas al siguiente y te descontamos lo que ya pagaste."
       >
         <div className="grid sm:grid-cols-2 gap-5">
           {caminos.map((c) => (
@@ -149,7 +109,7 @@ export default function Page() {
               <p className="mt-1 text-sm text-primary">{c.meta}</p>
               <p className="mt-4 text-sm text-muted-foreground leading-relaxed flex-1">{c.text}</p>
               <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-foreground group-hover:text-primary transition-colors">
-                {c.cta}
+                Ver {c.title}
                 <ChevronRight className="w-4 h-4" />
               </span>
             </Link>
@@ -159,11 +119,11 @@ export default function Page() {
 
       <Section bg="bg-neutral-100" id="paquetes">
         <SectionHeader title="Nuestros paquetes" text="Precio fijo y plazo claro en cada uno. Si tu negocio crece, te descontamos lo que ya pagaste." />
-        <PlansTable plans={featuredPackages} />
+        <PlansTable plans={featuredPackages} cols={4} />
 
         <div className="mt-8 rounded-xl border border-foreground/80 bg-white overflow-hidden">
           <div className="bg-neutral-100 border-b border-foreground/80 px-6 py-5">
-            <h3 className="text-xl font-light text-foreground">Otros servicios</h3>
+            <h3 className="text-xl font-light text-foreground">También</h3>
           </div>
           <ul className="divide-y divide-border">
             {secondaryPackages.map((p) => (

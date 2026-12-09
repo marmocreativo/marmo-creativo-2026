@@ -2,9 +2,9 @@ import { Award, Building, Code2, Infinity as InfinityIcon, Palette, Rocket, Sear
 import { ServicePage, type ServicePageConfig } from "@/components/site/service-page";
 
 export const metadata = {
-  title: "Sistemas a Medida y CMS Personalizado | Marmo Creativo",
+  title: "Sitios Web a la Medida con Funciones Propias | Marmo Creativo",
   description:
-    "Sistemas de gestión de contenido construidos a la medida de tu negocio, con tecnologías modernas como Laravel, React y Supabase. Cotización a medida según tu proyecto.",
+    "Sitios web con funciones y herramientas programadas desde cero para tu negocio: citas, cotizadores, áreas de clientes y paneles. Diseño personalizado y 12 meses de soporte.",
   keywords: [
     "CMS personalizado México",
     "desarrollo de software a medida",
@@ -13,9 +13,9 @@ export const metadata = {
     "software empresarial a medida CDMX",
   ],
   openGraph: {
-    title: "Sistemas a Medida y CMS Personalizado | Marmo Creativo",
+    title: "Sitios Web a la Medida con Funciones Propias | Marmo Creativo",
     description:
-      "Sistemas de gestión de contenido construidos a la medida de tu negocio, con tecnologías modernas.",
+      "Sitios web con funciones programadas desde cero para tu negocio, con diseño personalizado.",
     siteName: "Marmo Creativo",
     locale: "es_MX",
     type: "website",
@@ -24,53 +24,53 @@ export const metadata = {
         url: "/og-web.jpg",
         width: 1200,
         height: 630,
-        alt: "Sistemas a Medida y CMS Personalizado - Marmo Creativo",
+        alt: "Sitios Web a la Medida con Funciones Propias - Marmo Creativo",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sistemas a Medida y CMS Personalizado",
+    title: "Sitios Web a la Medida con Funciones Propias",
     description:
-      "Cada línea de código a tu medida. Cotización según tu proyecto.",
+      "Funciones programadas desde cero y diseño personalizado. Cotización según tu proyecto.",
   },
   alternates: {
-    canonical: "/paginas-web/cms-custom",
+    canonical: "/paginas-web/a-medida",
   },
 };
 
 const config: ServicePageConfig = {
   portafolio: "cms-custom",
   heroBg: "/images/custom_bg.jpg",
-  eyebrow: "Para negocios cuyos procesos no caben en una solución estándar",
-  title: "Un sistema hecho para cómo trabaja tu negocio",
+  eyebrow: "Para cuando tu sitio necesita hacer algo, no solo mostrarse",
+  title: "Sitios web con funciones hechas para tu negocio",
   intro:
-    "Cuando las soluciones estándar no cubren lo que tu negocio necesita, construimos un sistema a la medida, con tecnologías modernas como Laravel, React y Supabase.",
+    "Citas en línea, cotizadores, áreas de clientes, catálogos con filtros o paneles internos: si tu sitio necesita una función que no existe en un paquete, la programamos desde cero, con diseño personalizado.",
   bullets: [
-    "Cada funcionalidad pensada para tu proceso real",
+    "Funciones programadas desde cero y diseño personalizado",
     "12 meses de soporte incluido después de la entrega",
   ],
   card: {
-    title: "Sistema a medida",
-    subtitle: "Construido desde cero, a la medida de tu negocio",
+    title: "Sitio a medida",
+    subtitle: "Diseño personalizado y funciones programadas desde cero",
     priceLabel: "Inversión",
     price: "Cotización a medida",
     priceNote: "Cada proyecto es distinto, lo cotizamos según tu alcance",
     note: "Consulta inicial sin costo · Incluye 12 meses de soporte",
     cta: "Platícanos tu proyecto",
-    waText: "Hola, quisiera platicar sobre un sistema a medida",
+    waText: "Hola, quisiera un sitio web a la medida",
   },
   why: {
     title: "Hecho a tu medida, de principio a fin.",
-    text: "Un sistema pensado para cómo trabaja tu negocio, con acompañamiento extendido después de la entrega.",
+    text: "Un sitio pensado para cómo trabaja tu negocio, con acompañamiento extendido después de la entrega.",
     stats: [
       { value: "100%", title: "A tu medida", description: "Cada funcionalidad pensada para tu proceso real" },
       { value: "12", title: "Meses de soporte sin costo", description: "Acompañamiento extendido después de la entrega" },
     ],
   },
   extra: {
-    title: "¿Cuándo necesitas algo hecho a tu medida?",
-    text: "Las soluciones estándar no siempre cubren las necesidades específicas de cada empresa.",
+    title: "¿Cuándo necesitas un sitio a la medida?",
+    text: "Cuando un paquete o un plugin ya no alcanzan para lo que tu negocio hace.",
     items: [
       { icon: Building, title: "Procesos únicos", description: "Flujos de trabajo que no se adaptan a soluciones estándar" },
       { icon: Users, title: "Múltiples roles", description: "Diferentes niveles de acceso y permisos" },
@@ -78,18 +78,18 @@ const config: ServicePageConfig = {
     ],
   },
   process: {
-    title: "Nuestro proceso de desarrollo",
-    subtitle: "Metodología ágil, pensada para llegar a un resultado sólido",
+    title: "Cómo trabajamos tu proyecto",
+    subtitle: "Por fases: ves avances desde el principio y apruebas cada etapa.",
     steps: [
-      { title: "Descubrimiento y análisis de requisitos", day: "Fase 1", icon: Search },
-      { title: "Arquitectura y planificación del sistema", day: "Fase 2", icon: Palette },
-      { title: "Desarrollo con metodología ágil", day: "Fase 3", icon: Code2 },
+      { title: "Entendemos tu proceso y lo que debe hacer el sitio", day: "Fase 1", icon: Search },
+      { title: "Diseño personalizado y plan de funciones", day: "Fase 2", icon: Palette },
+      { title: "Programación con entregas parciales", day: "Fase 3", icon: Code2 },
       { title: "Entrega, capacitación y 12 meses de soporte", day: "Fase 4", icon: Rocket },
     ],
   },
   cases: {
-    title: "Sistemas que hoy mueven negocios",
-    text: "Construidos desde cero para procesos que ninguna herramienta estándar resolvía.",
+    title: "Sitios a la medida que hoy funcionan",
+    text: "Programados desde cero para procesos que ningún paquete resolvía.",
     items: [
       { image: "/images/custom/fitbyblue.png", tag: "Fitness", title: "Fit by Blue", description: "Plataforma a medida para gestionar usuarios y procesos propios del negocio", url: "https://fitbyblue.mx" },
       { image: "/images/custom/review.png", tag: "Certificaciones", title: "TOEIC MX", description: "Sistema de gestión de citas y exámenes de certificación construido desde cero", url: "https://toeic.mx" },
@@ -100,7 +100,7 @@ const config: ServicePageConfig = {
     title: "Lo que incluye tu proyecto",
     subtitle: "Cotización a medida · Consulta inicial sin costo",
     items: [
-      { icon: Code2, title: "100% personalizado", description: "Cada línea de código construida para tu proceso, no una plantilla" },
+      { icon: Code2, title: "Programado desde cero", description: "Cada función construida para tu proceso" },
       { icon: Rocket, title: "Tecnología actual", description: "Rápido hoy y fácil de ampliar mañana" },
       { icon: ShieldCheck, title: "Tu información protegida", description: "Accesos por rol, respaldos y buenas prácticas de seguridad" },
       { icon: Award, title: "12 meses de soporte después de la entrega", description: "Acompañamiento extendido, sin costo extra" },

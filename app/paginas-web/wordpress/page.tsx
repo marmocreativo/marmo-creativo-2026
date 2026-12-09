@@ -4,7 +4,7 @@ import { ServicePage, type ServicePageConfig } from "@/components/site/service-p
 export const metadata = {
   title: "WordPress Profesional para tu Negocio | Marmo Creativo",
   description:
-    "Sitio web en WordPress, fácil de actualizar tú mismo, seguro y completo. Diseño a medida desde $8,000 MXN, entrega en 4 semanas.",
+    "Sitio web en WordPress, fácil de actualizar tú mismo, seguro y completo. Plantilla personalizada con tu marca desde $6,000 MXN, entrega en 4 semanas.",
   keywords: [
     "página web WordPress México",
     "desarrollo WordPress profesional CDMX",
@@ -32,7 +32,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "WordPress Profesional para tu Negocio",
     description:
-      "Fácil de actualizar, seguro y completo. Desde $8,000 MXN.",
+      "Fácil de actualizar, seguro y completo. Desde $6,000 MXN.",
   },
   alternates: {
     canonical: "/paginas-web/wordpress",
@@ -52,9 +52,9 @@ const config: ServicePageConfig = {
   ],
   card: {
     title: "WordPress profesional completo",
-    subtitle: "Diseño y desarrollo a medida, listo para que lo gestiones tú mismo",
+    subtitle: "Plantilla de WordPress personalizada con tu marca, lista para que la gestiones tú",
     priceLabel: "Desde",
-    price: "$8,000 MXN",
+    price: "$6,000 MXN",
     note: "No incluye dominio ni hosting · Incluye 3 meses de soporte",
     cta: "Quiero mi WordPress",
     waText: "Hola, quisiera un sitio en WordPress",
@@ -72,7 +72,7 @@ const config: ServicePageConfig = {
     subtitle: "4 semanas, un proceso claro, con capacitación incluida",
     steps: [
       { title: "Planificación del sitio y su estructura", day: "Semana 1", icon: Search },
-      { title: "Diseño personalizado con tu contenido", day: "Semana 1-2", icon: Palette },
+      { title: "Personalizamos la plantilla con tu marca y contenido", day: "Semana 1-2", icon: Palette },
       { title: "Desarrollo en WordPress y capacitación", day: "Semana 2-3", icon: Code2 },
       { title: "Entrega y 3 meses de soporte", day: "Semana 4", icon: Rocket },
     ],
@@ -88,7 +88,7 @@ const config: ServicePageConfig = {
   },
   includes: {
     title: "Lo que incluye tu inversión",
-    subtitle: "Desde $8,000 MXN · No incluye dominio ni hosting",
+    subtitle: "Desde $6,000 MXN · No incluye dominio ni hosting",
     items: [
       { icon: RefreshCw, title: "Fácil de actualizar sin programación", description: "Editor intuitivo para que gestiones tu contenido tú mismo" },
       { icon: ShieldCheck, title: "Seguro y siempre actualizado", description: "Actualizaciones y backups que protegen tu sitio" },
@@ -100,7 +100,7 @@ const config: ServicePageConfig = {
     title: "¿Quieres actualizar tu sitio tú mismo?",
     text: "Cuéntanos qué quieres poder cambiar tú solo en tu sitio y te decimos cómo quedaría y cuánto cuesta.",
     priceLabel: "Inversión desde",
-    price: "$8,000 MXN",
+    price: "$6,000 MXN",
   },
 };
 

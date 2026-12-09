@@ -106,7 +106,7 @@ export const ciudades: Ciudad[] = [
       },
       {
         q: "¿Puedo tener un sitio más grande para mi empresa?",
-        a: "Sí. Además de la Página Express, hacemos sitios corporativos, e-commerce y software a la medida.",
+        a: "Sí. Además de la Página Express, hacemos sitios Express Plus de 5 secciones, WordPress, sitios a la medida, tiendas en línea y mantenimiento.",
       },
     ],
   },
@@ -120,7 +120,7 @@ export const ciudades: Ciudad[] = [
     intro:
       "Puebla combina turismo, gastronomía, comercio y una industria creciente. Para un negocio local, aparecer en Google cuando alguien busca “cerca de mí” puede ser lo que atrae al cliente que viene de paso o al vecino que busca algo nuevo.",
     contexto:
-      "Atendemos a negocios poblanos en línea. Adaptamos la estructura probada de tu giro a tu marca y te ayudamos a configurar tu presencia en Google para que te encuentren por zona.",
+      "Atendemos a negocios poblanos en línea. Diseñamos tu página a la medida de tu negocio y te ayudamos a configurar tu presencia en Google para que te encuentren por zona.",
     zonas: [
       "Centro Histórico de Puebla",
       "Angelópolis y Lomas de Angelópolis",
@@ -134,7 +134,7 @@ export const ciudades: Ciudad[] = [
       },
       {
         q: "Mi negocio es turístico o gastronómico, ¿sirve la Página Express?",
-        a: "Sí. Para restaurantes y cafeterías tenemos una estructura con menú, ubicación y pedidos o reservaciones por WhatsApp.",
+        a: "Sí. Para restaurantes y cafeterías diseñamos páginas con menú, ubicación y pedidos o reservaciones por WhatsApp.",
       },
       {
         q: "¿Atienden negocios de Cholula y la zona metropolitana?",

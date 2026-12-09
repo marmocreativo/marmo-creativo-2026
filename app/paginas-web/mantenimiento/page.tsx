@@ -3,13 +3,13 @@ import { CarruselPortafolio } from "@/components/portafolio/carrusel";
 import { TestimonialsSlider } from "@/components/home/testimonials-slider";
 import { PageHero } from "@/components/site/service-page";
 import { CtaBand, IconCard, PlansTable, Section, SectionHeader, SplitSection, StatCard, type Plan } from "@/components/site/blocks";
-import { whatsappLink } from "@/lib/seo/oferta";
+import { descuentosMantenimiento, planesMantenimiento, whatsappLink } from "@/lib/seo/oferta";
 import { testimonios } from "@/lib/testimonios";
 
 export const metadata = {
-  title: "Mantenimiento Web Mensual | Marmo Creativo",
+  title: "Mantenimiento y Seguridad Web | Marmo Creativo",
   description:
-    "Si tu sitio fue abandonado por negligencia propia o de tu desarrollador anterior, lo rescatamos y lo mantenemos seguro, actualizado y funcionando. Planes desde $800 MXN/mes.",
+    "Si tu sitio fue abandonado por negligencia propia o de tu desarrollador anterior, lo rescatamos y lo mantenemos seguro, actualizado y funcionando. Planes desde $500 MXN/mes.",
   keywords: [
     "mantenimiento web para empresas México",
     "rescate de sitio web abandonado",
@@ -18,7 +18,7 @@ export const metadata = {
     "sitio web abandonado por desarrollador",
   ],
   openGraph: {
-    title: "Mantenimiento Web Mensual | Marmo Creativo",
+    title: "Mantenimiento y Seguridad Web | Marmo Creativo",
     description:
       "Si tu sitio fue abandonado por negligencia propia o de tu desarrollador anterior, lo rescatamos y lo mantenemos funcionando.",
     siteName: "Marmo Creativo",
@@ -29,15 +29,15 @@ export const metadata = {
         url: "/og-web.jpg",
         width: 1200,
         height: 630,
-        alt: "Mantenimiento Web Mensual - Marmo Creativo",
+        alt: "Mantenimiento y Seguridad Web - Marmo Creativo",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mantenimiento Web Mensual",
+    title: "Mantenimiento y Seguridad Web",
     description:
-      "Rescatamos sitios abandonados y los mantenemos funcionando. Desde $800 MXN/mes.",
+      "Rescatamos sitios abandonados y los mantenemos funcionando. Desde $500 MXN/mes.",
   },
   alternates: {
     canonical: "/paginas-web/mantenimiento",
@@ -57,40 +57,7 @@ const services = [
   { icon: Search, title: "Monitoreo SEO", description: "Seguimiento constante del posicionamiento" },
 ];
 
-const plans: Plan[] = [
-  {
-    name: "Cuidado Esencial",
-    price: "$800",
-    unit: "MXN + IVA / mes",
-    lead: "Lo mínimo para que tu sitio no quede a la deriva",
-    items: ["Backup semanal automático", "Updates de seguridad básicos", "Monitoreo uptime 24/7", "Soporte por email"],
-    cta: "Contratar",
-    href: whatsappLink("Hola, me interesa el plan Cuidado Esencial"),
-    external: true,
-  },
-  {
-    name: "Cuidado Activo",
-    badge: "Más elegido",
-    price: "$1,500",
-    unit: "MXN + IVA / mes",
-    lead: "Mantenimiento constante para empresas con presencia activa",
-    items: ["Backup diario automático", "Updates completos", "Soporte por WhatsApp", "Hasta 5 cambios al mes"],
-    cta: "Contratar",
-    href: whatsappLink("Hola, me interesa el plan Cuidado Activo"),
-    external: true,
-    featured: true,
-  },
-  {
-    name: "Cuidado Total",
-    price: "$2,800",
-    unit: "MXN + IVA / mes",
-    lead: "Para sitios que no pueden caerse ni un día",
-    items: ["Backup diario + versionado", "Updates inmediatos", "Soporte prioritario", "Cambios ilimitados"],
-    cta: "Contratar",
-    href: whatsappLink("Hola, me interesa el plan Cuidado Total"),
-    external: true,
-  },
-];
+const plans: Plan[] = planesMantenimiento;
 
 const testimonials = testimonios;
 
@@ -102,7 +69,7 @@ export default function Page() {
         eyebrow="Para sitios que se quedaron sin quien los cuide"
         title="Tu sitio no debería quedar abandonado otra vez"
         intro="El programador desapareció, nadie actualiza los plugins y nadie sabe dónde está el hosting. Le pasa a muchas empresas. Lo revisamos, lo ponemos al día y lo cuidamos cada mes."
-        bullets={["Protección 24/7 contra hackers y caídas", "Backups automáticos y soporte continuo"]}
+        bullets={["Protección 24/7 contra hackers y caídas", "Sin plazo forzoso: paga 6 meses y te regalamos 1, paga el año y te regalamos 2"]}
       >
         <div className="bg-white text-foreground p-6 sm:p-8 shadow-2xl">
           <p className="text-xs tracking-[0.15em] uppercase text-primary">Señales de alerta</p>
@@ -159,7 +126,7 @@ export default function Page() {
       </Section>
 
       <Section bg="bg-neutral-100">
-        <SectionHeader title="Planes de mantenimiento mensual" text="Sin compromisos largos. Cancela cuando quieras." />
+        <SectionHeader title="Planes de mantenimiento y seguridad" text={descuentosMantenimiento} />
         <PlansTable plans={plans} />
         <CarruselPortafolio categoria="mantenimiento" className="mt-16" />
       </Section>
@@ -169,7 +136,7 @@ export default function Page() {
         title="No dejes que tu sitio se abandone otra vez"
         text="Cuéntanos en qué estado está tu sitio actual. Lo evaluamos y te ayudamos a elegir el plan correcto para tu empresa."
         priceLabel="Planes desde"
-        price="$800 MXN"
+        price="$500 MXN / mes"
         cta="Quiero proteger mi sitio"
         href={whatsappLink("Hola, quisiera saber más sobre mantenimiento web")}
       />

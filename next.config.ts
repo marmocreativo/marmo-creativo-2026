@@ -16,7 +16,10 @@ const nextConfig: NextConfig = {
         return [
             { source: "/home.html", destination: "/", permanent: true },
             { source: "/outsourcing-creativo", destination: "/outsourcing", permanent: true },
-            { source: "/paginas-web/landing-pages", destination: "/precios", permanent: true },
+            { source: "/paginas-web/landing-pages", destination: "/paginas-web/express", permanent: true },
+            { source: "/paginas-web/sitio-corporativo", destination: "/paginas-web/express-plus", permanent: true },
+            { source: "/paginas-web/cms-custom", destination: "/paginas-web/a-medida", permanent: true },
+            { source: "/para-emprendedores", destination: "/paginas-web/express-plus", permanent: true },
         ]
     },
 }

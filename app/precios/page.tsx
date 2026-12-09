@@ -4,12 +4,13 @@ import { Check, ChevronRight, Clock, X } from "lucide-react";
 import { SiWhatsapp } from "@icons-pack/react-simple-icons";
 import { Faq } from "@/components/seo/faq";
 import { JsonLd } from "@/components/seo/json-ld";
-import { faqsPrecios, paquetesWeb, whatsappLink } from "@/lib/seo/oferta";
+import { descuentosMantenimiento, faqsPrecios, paquetesWeb, planesMantenimiento, whatsappLink } from "@/lib/seo/oferta";
+import { PlansTable, Section, SectionHeader } from "@/components/site/blocks";
 
 export const metadata: Metadata = {
   title: "Precios de Páginas Web en México 2026 | Desde $3,500 MXN",
   description:
-    "Paquetes de páginas web con precio fijo: Express $3,500 (72 horas), Express Plus $5,000, Corporativo $7,000. Hosting y dominio el primer año incluidos.",
+    "Precios de páginas web: Express $3,500 en 72 horas, Express Plus $5,000, WordPress desde $6,000, sitios a la medida y mantenimiento desde $500 al mes. Hosting y dominio el primer año incluidos en Express.",
   alternates: { canonical: "/precios" },
   openGraph: {
     title: "Precios de Páginas Web en México 2026 | Marmo Creativo",
@@ -118,7 +119,7 @@ export default function Page() {
           </h1>
           <p className="mt-6 sm:mt-8 text-lg sm:text-xl text-white/85 max-w-2xl leading-relaxed">
             Desde <strong className="text-white">$3,500 MXN</strong>, con hosting y dominio .com el primer año
-            incluidos. Elige según qué tan rápido y qué tan a la medida lo necesitas.
+            incluidos. Elige según el tamaño de tu negocio y lo que necesita hacer tu sitio.
           </p>
           <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
             <Link
@@ -170,7 +171,7 @@ export default function Page() {
                 </div>
 
                 <div className="flex flex-col flex-1 px-6 py-6">
-                  <div className="text-5xl font-light text-foreground">
+                  <div className={`${p.price.length > 7 ? "text-4xl" : "text-5xl"} font-light text-foreground`}>
                     {p.price}
                     <span className="ml-2 text-base text-muted-foreground">{p.unit ?? "MXN"}</span>
                   </div>
@@ -244,8 +245,14 @@ export default function Page() {
         </div>
       </section>
 
+      {/* Mantenimiento y Seguridad */}
+      <Section bg="bg-neutral-100" id="mantenimiento">
+        <SectionHeader title="Mantenimiento y Seguridad" text={descuentosMantenimiento} />
+        <PlansTable plans={planesMantenimiento} />
+      </Section>
+
       {/* Qué no incluye */}
-      <section className="relative py-20 md:py-28 bg-neutral-100 overflow-hidden">
+      <section className="relative py-20 md:py-28 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-12 lg:gap-16 items-start">
           <div className="lg:sticky lg:top-28">
             <div className="flex items-center gap-2 text-sm text-muted-foreground mb-5">
@@ -279,7 +286,7 @@ export default function Page() {
       </section>
 
             {/* Comparativa */}
-      <section className="relative py-20 md:py-28 bg-white overflow-hidden">
+      <section className="relative py-20 md:py-28 bg-neutral-100 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 mb-12 items-end">
             <h2 className="text-4xl md:text-5xl font-light leading-tight text-foreground">

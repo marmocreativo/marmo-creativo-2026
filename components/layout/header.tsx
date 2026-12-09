@@ -15,22 +15,17 @@ import {
 import { NavDropdown } from "./nav-dropdown";
 import { UserAccess } from "./user-access";
 
-const rapidoItems = [
-  { label: "Página Express en 72 h", href: "/empezar" },
-  { label: "Express Plus", href: "/empezar?paquete=plus" },
-  { label: "Precios", href: "/precios" },
-  { label: "Todas las páginas web", href: "/paginas-web" },
-];
-
-const aLaMedidaItems = [
-  { label: "Sitio Corporativo", href: "/paginas-web/sitio-corporativo" },
+const paginasWebItems = [
+  { label: "Express · 72 h", href: "/paginas-web/express" },
+  { label: "Express Plus · 5 secciones", href: "/paginas-web/express-plus" },
   { label: "WordPress", href: "/paginas-web/wordpress" },
-  { label: "Tienda en línea", href: "/paginas-web/ecommerce" },
-  { label: "Sistemas a medida", href: "/paginas-web/cms-custom" },
-  { label: "Mantenimiento", href: "/paginas-web/mantenimiento" },
+  { label: "A medida", href: "/paginas-web/a-medida" },
+  { label: "Mantenimiento y Seguridad", href: "/paginas-web/mantenimiento" },
+  { label: "Comparar precios", href: "/precios" },
 ];
 
 const otrosServiciosItems = [
+  { label: "Tienda en línea", href: "/paginas-web/ecommerce" },
   { label: "Diseño gráfico", href: "/diseno-grafico" },
   { label: "Desarrollo de software", href: "/desarrollo-software" },
   { label: "Outsourcing para agencias", href: "/outsourcing" },
@@ -44,8 +39,7 @@ const herramientasItems = [
 ];
 
 const grupos = [
-  { label: "Página en 72 h", items: rapidoItems },
-  { label: "A la medida", items: aLaMedidaItems },
+  { label: "Páginas web", items: paginasWebItems },
   { label: "Otros servicios", items: otrosServiciosItems },
 ];
 
@@ -87,7 +81,7 @@ export function Header() {
             />
           </Link>
 
-          <nav className="hidden xl:flex items-center gap-7">
+          <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
             {grupos.map((g) => (
               <NavDropdown key={g.label} label={g.label} items={g.items} />
             ))}
@@ -106,7 +100,7 @@ export function Header() {
 
         {/* Derecha: WhatsApp + CTA (desktop) y hamburguesa (móvil) */}
         <div className="flex items-center justify-end gap-2">
-          <div className="hidden xl:flex items-center gap-6">
+          <div className="hidden lg:flex items-center gap-6">
             <a
               href="https://wa.me/525523995604"
               target="_blank"
@@ -126,7 +120,7 @@ export function Header() {
 
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
-              <Button variant="secondary" size="icon" className="xl:hidden">
+              <Button variant="secondary" size="icon" className="lg:hidden">
                 <Menu className="h-6 w-6" />
                 <span className="sr-only">Abrir menú</span>
               </Button>

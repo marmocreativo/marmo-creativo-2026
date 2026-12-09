@@ -56,7 +56,7 @@ export const giros: Giro[] = [
       },
       {
         q: "¿Incluye un sistema de agenda en línea?",
-        a: "La Página Express agenda por WhatsApp o formulario. Si quieres una agenda con calendario y recordatorios, lo cotizamos como parte del paquete Plus o como proyecto aparte.",
+        a: "La Página Express agenda por WhatsApp o formulario. Si quieres una agenda con calendario y recordatorios, lo hacemos como sitio A medida.",
       },
       {
         q: "¿Qué necesito mandarte para empezar?",

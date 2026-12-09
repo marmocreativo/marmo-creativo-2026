@@ -43,7 +43,7 @@ export const metadata: Metadata = {
 };
 
 const beneficios = [
-  { icon: Globe, title: "Una página que da confianza", description: "Diseñada para tu giro, con tu logo, tus fotos y tus colores. Se ve bien en el celular, que es donde te van a ver." },
+  { icon: Globe, title: "Diseñada a la medida", description: "Hecha a mano para tu negocio, sin plantillas ni IA, con tu logo, tus fotos y tus colores. Se ve bien en el celular." },
   { icon: MapPin, title: "Apareces en Google Maps", description: "Damos de alta o arreglamos tu perfil para que salgas cuando busquen “cerca de mí”." },
   { icon: MessageCircle, title: "Te escriben en un toque", description: "Botón de WhatsApp y formulario. Ningún cliente se queda con la duda." },
   { icon: ShieldCheck, title: "Hosting, dominio y candado SSL", description: "El primer año va incluido. Después renuevas en $1,500 MXN al año. Nada más." },
@@ -53,7 +53,7 @@ const beneficios = [
 
 const condiciones = [
   { title: "Nos mandas todo de una vez", description: "Logo, fotos, servicios, horarios y datos de contacto. Es lo que más tiempo ahorra." },
-  { title: "Estructura probada para tu giro", description: "Sabemos qué funciona para negocios como el tuyo y lo adaptamos a tu marca, tus fotos y tus textos." },
+  { title: "Una página, una persona", description: "Una sola página bien enfocada y una sola persona a cargo: sin juntas, sin intermediarios." },
   { title: "El reloj arranca con tu pago", description: "Desde que confirmamos tu pago y tu información, cuentan las 72 horas hábiles." },
   { title: "Hablas con quien la hace", description: "Sin intermediarios. Quien te contesta el WhatsApp es quien diseña tu página." },
   { title: "Respuestas el mismo día", description: "Si tenemos una duda y nos respondes rápido, el plazo se mantiene." },
@@ -73,14 +73,14 @@ const statsAbout = [
 
 
 const serviciosLista = [
-  { label: "Sitios corporativos", href: "/paginas-web/sitio-corporativo" },
-  { label: "Tiendas en línea", href: "/paginas-web/ecommerce" },
+  { label: "Sitios de 5 secciones", href: "/paginas-web/express-plus" },
   { label: "Sitios en WordPress", href: "/paginas-web/wordpress" },
-  { label: "Sistemas a medida", href: "/paginas-web/cms-custom" },
-  { label: "Software y automatizaciones", href: "/desarrollo-software" },
+  { label: "Sitios a la medida", href: "/paginas-web/a-medida" },
+  { label: "Mantenimiento y Seguridad", href: "/paginas-web/mantenimiento" },
+  { label: "Tiendas en línea", href: "/paginas-web/ecommerce" },
   { label: "Diseño gráfico e identidad", href: "/diseno-grafico" },
+  { label: "Software y automatizaciones", href: "/desarrollo-software" },
   { label: "Desarrollo para agencias", href: "/outsourcing" },
-  { label: "Mantenimiento web", href: "/paginas-web/mantenimiento" },
 ];
 
 const testimonials = testimonios;
@@ -218,15 +218,13 @@ export default function Page() {
               y no 3 semanas?
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Porque no empezamos en blanco. Para cada giro ya tenemos una estructura probada: qué
-              secciones van, en qué orden y qué necesita ver tu cliente para escribirte. Sobre esa base
-              ponemos tu marca, tus fotos y tus servicios. ¿Necesitas algo diseñado desde cero? Para eso
-              está el Sitio Corporativo.
+              Cada Express se diseña a mano, sin plantillas ni IA. Es rápida porque es una sola
+              página, la hace una sola persona y el proceso está claro desde el inicio. ¿Necesitas más
+              secciones? Para eso está Express Plus, en 5 días hábiles.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Así el tiempo se va en lo que importa, que tu página se vea como tu negocio, y no en
-              reinventar un menú. De ti solo necesitamos tu información completa y tu pago; con eso
-              arrancan las 72 horas hábiles.
+              De ti solo necesitamos tu información completa (logo, fotos, servicios, horarios) y tu pago;
+              con eso arrancan las 72 horas hábiles.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Si falta algo, te avisamos de inmediato para no perder tiempo.
@@ -285,7 +283,7 @@ export default function Page() {
                 </div>
 
                 <div className="flex flex-col flex-1 px-6 py-6">
-                  <div className="text-5xl font-light text-foreground">
+                  <div className={`${p.price.length > 7 ? "text-4xl" : "text-5xl"} font-light text-foreground`}>
                     {p.price}
                     <span className="ml-2 text-base text-muted-foreground">{p.unit ?? "MXN"}</span>
                   </div>
@@ -318,7 +316,8 @@ export default function Page() {
           </div>
 
           <p className="mt-6 text-sm text-muted-foreground">
-            Renovación anual de hosting + dominio: $1,500 MXN (.com) · $2,000 MXN (.com.mx / .mx).{" "}
+            Renovación anual de hosting + dominio: $1,500 MXN (.com) · $2,000 MXN (.com.mx / .mx). Mantenimiento y
+            Seguridad desde $500 MXN al mes.{" "}
             <Link href="/precios" className="text-primary underline underline-offset-4">
               Ver comparativa completa y preguntas frecuentes
             </Link>

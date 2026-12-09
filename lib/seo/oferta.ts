@@ -6,7 +6,7 @@ export const whatsappLink = (text: string) =>
 export const faqsOferta = [
   {
     q: "¿De verdad mi página queda lista en 72 horas?",
-    a: "Sí. Partimos de una estructura probada para tu giro y la adaptamos a tu marca, por eso podemos entregar rápido sin sacrificar calidad. El plazo corre desde que recibimos tu pago y tu información completa.",
+    a: "Sí. Es una sola página, la diseña una sola persona y el proceso es claro, por eso podemos entregar rápido sin usar plantillas. El plazo corre desde que recibimos tu pago y tu información completa.",
   },
   {
     q: "¿Cuándo empieza a contar el tiempo?",
@@ -14,7 +14,7 @@ export const faqsOferta = [
   },
   {
     q: "¿Qué incluyen los $3,500 MXN?",
-    a: "Una página web profesional de una sola página, adaptada a celular, con botón de WhatsApp, formulario de contacto, alta u optimización de tu perfil de Google Maps, y el primer año de hosting y dominio .com incluidos.",
+    a: "Una página web diseñada a la medida de tu negocio (sin plantillas ni IA), adaptada a celular, con botón de WhatsApp, formulario de contacto, alta u optimización de tu perfil de Google Maps, y el primer año de hosting y dominio .com incluidos.",
   },
   {
     q: "¿Qué pasa si no me gusta el resultado?",
@@ -37,7 +37,7 @@ export const faqsOferta = [
 export const faqsPrecios = [
   {
     q: "¿Cuánto cuesta una página web en México?",
-    a: "Depende del tipo de proyecto. Una página de una sola sección con estructura probada para tu giro cuesta desde $3,500 MXN; un sitio con varias secciones desde $5,000; un sitio corporativo a la medida desde $7,000; y proyectos de e-commerce o sistemas a medida se cotizan según el alcance.",
+    a: "Depende de lo que necesites. Una página de una sección (Express) cuesta $3,500 MXN; un sitio de hasta 5 secciones (Express Plus) $5,000; un sitio en WordPress que tú actualizas, desde $6,000; y un sitio con funciones programadas a la medida se cotiza según el alcance.",
   },
   {
     q: "¿Hay mensualidades?",
@@ -78,7 +78,7 @@ export const paquetesWeb: PaqueteWeb[] = [
     note: "Pago único · incluye hosting y dominio .com el primer año",
     lead: "Qué incluye:",
     items: [
-      "1 página con estructura probada para tu giro",
+      "1 página diseñada a la medida, sin plantillas ni IA",
       "Entrega en 72 horas hábiles",
       "Alta u optimización de Google Maps",
       "Botón de WhatsApp y formulario",
@@ -86,45 +86,90 @@ export const paquetesWeb: PaqueteWeb[] = [
       "Certificado SSL",
       "1 ronda de ajustes",
     ],
-    cta: "Empezar con Express",
-    href: "/empezar",
+    cta: "Ver Express",
+    href: "/paginas-web/express",
   },
   {
     name: "Express Plus",
     price: "$5,000",
     note: "Pago único · incluye hosting y dominio .com el primer año",
     lead: "Todo lo de Express, más:",
-    items: ["Hasta 5 secciones", "Galería de fotos", "Blog básico", "SEO local básico", "Entrega en 5 días hábiles"],
-    cta: "Quiero Express Plus",
-    href: "/empezar?paquete=plus",
+    items: ["Hasta 5 secciones con contacto", "Galería de fotos", "Blog básico", "SEO local básico", "Entrega en 5 días hábiles"],
+    cta: "Ver Express Plus",
+    href: "/paginas-web/express-plus",
   },
   {
-    name: "Sitio Corporativo",
-    price: "$7,000",
-    note: "Pago único · hosting y dominio se cotizan aparte",
-    lead: "Diseñado desde cero:",
+    name: "WordPress",
+    price: "$6,000",
+    note: "Desde · hosting y dominio se cotizan aparte",
+    lead: "Para actualizarlo tú mismo:",
     items: [
-      "Diseño original para tu empresa",
-      "5 o más secciones",
-      "Optimizado para velocidad y Google",
-      "3 meses de soporte incluidos",
-      "Entrega en 3-4 semanas",
+      "Plantilla de WordPress personalizada con tu marca",
+      "Editas textos, fotos y blog sin programar",
+      "Capacitación incluida",
+      "3 meses de soporte",
+      "Entrega en 4 semanas",
     ],
-    cta: "Ver Sitio Corporativo",
-    href: "/paginas-web/sitio-corporativo",
+    cta: "Ver WordPress",
+    href: "/paginas-web/wordpress",
   },
   {
-    name: "Proyectos a medida",
-    price: "$8,000+",
-    note: "Se cotiza según el alcance",
-    lead: "WordPress, tiendas y sistemas:",
+    name: "A medida",
+    price: "Cotización",
+    unit: "",
+    note: "Según las funciones que necesites",
+    lead: "Funciones programadas desde cero:",
     items: [
-      "WordPress desde $8,000",
-      "Tienda en línea desde $20,000",
-      "Sistemas a medida",
-      "Mantenimiento desde $800 + IVA al mes",
+      "Diseño personalizado",
+      "Citas, cotizadores, áreas de clientes o paneles",
+      "Programado desde cero para tu negocio",
+      "12 meses de soporte",
     ],
-    cta: "Ver todos los servicios",
-    href: "/paginas-web",
+    cta: "Ver A medida",
+    href: "/paginas-web/a-medida",
+  },
+];
+
+// Mantenimiento y Seguridad. Sin plazo forzoso; descuento por pago adelantado.
+export const descuentosMantenimiento = "Sin plazo forzoso. Paga 6 meses y te regalamos 1; paga el año completo y te regalamos 2.";
+
+export const planesMantenimiento = [
+  {
+    name: "Esencial",
+    price: "$500",
+    unit: "MXN + IVA / mes",
+    lead: "Lo mínimo para que tu sitio no quede a la deriva",
+    items: ["Backup semanal automático", "Actualizaciones de seguridad", "Monitoreo 24/7 de caídas", "Soporte por correo"],
+    cta: "Contratar",
+    href: whatsappLink("Hola, me interesa el plan Esencial de mantenimiento"),
+    external: true,
+  },
+  {
+    name: "Activo",
+    badge: "Más elegido",
+    price: "$1,500",
+    unit: "MXN + IVA / mes",
+    lead: "Mantenimiento constante para sitios con movimiento",
+    items: ["Backup diario automático", "Actualizaciones completas", "Soporte por WhatsApp", "Hasta 5 cambios al mes"],
+    cta: "Contratar",
+    href: whatsappLink("Hola, me interesa el plan Activo de mantenimiento"),
+    external: true,
+    featured: true,
+  },
+  {
+    name: "Total",
+    price: "$2,800",
+    unit: "MXN + IVA / mes",
+    lead: "Para sitios que no pueden caerse ni un día",
+    items: [
+      "Backup diario + versionado",
+      "Actualizaciones inmediatas",
+      "Protección y parches express contra ataques con IA",
+      "Soporte prioritario",
+      "Cambios ilimitados",
+    ],
+    cta: "Contratar",
+    href: whatsappLink("Hola, me interesa el plan Total de mantenimiento"),
+    external: true,
   },
 ];

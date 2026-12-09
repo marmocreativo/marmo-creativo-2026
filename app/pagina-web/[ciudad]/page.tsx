@@ -204,7 +204,7 @@ export default async function Page({ params }: { params: Promise<{ ciudad: strin
               Página web para tu giro
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed max-w-md">
-              Tenemos una estructura probada para cada tipo de negocio, con las secciones que tu cliente
+              Diseñamos tu página a la medida de tu tipo de negocio, con las secciones que tu cliente
               espera ver.
             </p>
           </div>
